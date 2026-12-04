@@ -1,0 +1,36 @@
+# ECHO configuration. Every value has a default in echo/config.py,
+# so you only need to change what you want to override.
+
+features:
+  bin_sec: 30            # activity-matrix bin size (seconds)
+  tolerance_bins: 1      # widen activity by +/- this many bins
+  tight_sec: 10          # "tightness": posts within this many seconds of another member
+  history_len: 64        # posts per account fed to the LSTM
+  min_history: 8         # skip accounts with fewer history posts
+  encoder: paraphrase-multilingual-MiniLM-L12-v2   # or "hashing" for the offline fallback
+
+graph:
+  dt_sec: 60             # co-timing window
+  min_weight: 2.0        # keep edges with at least two independent signals
+  min_cluster: 5         # smallest cluster to analyse
+  max_group: 300         # skip URL/hashtag groups bigger than this (pair explosion)
+  use_text_edges: true
+  text_sim: 0.9          # cosine similarity for a text edge
+  resolution: 1.0        # Louvain resolution
+  seed: 7
+
+baseline:
+  n_draws: 200           # random same-size groups per cluster
+  n_draws_slow: 50       # for the slower statistics (tightness, network)
+  max_posts: 300         # cap posts per group when computing text similarity
+  seed: 0
+
+decision:
+  tc: 0.5                # coordination threshold
+  ta: 0.5                # authenticity threshold
+  review_band: 0.08
+  alpha: 0.3             # weight of group homogeneity in the authenticity score
+
+paths:
+  models: models
+  data: data
