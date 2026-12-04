@@ -1,0 +1,612 @@
+% ECHO research paper (IEEE conference format).
+% Every number in the text comes from generated/macros.tex, which paper/run_experiments.py writes.
+% Rerun that script (full mode, with PyTorch) before submission; do not type numbers by hand.
+\newif\ifieee
+\IfFileExists{IEEEtran.cls}{\ieeetrue}{\ieeefalse}
+\ifieee
+  \documentclass[conference]{IEEEtran}
+  \IEEEoverridecommandlockouts
+\else
+  % Fallback when IEEEtran.cls is missing: same page geometry and fonts as IEEE conference papers.
+  \documentclass[10pt,twocolumn,letterpaper]{article}
+  \usepackage[letterpaper,top=0.75in,bottom=1in,left=0.625in,right=0.625in,columnsep=0.25in]{geometry}
+  \usepackage{mathptmx}
+  \usepackage{titlesec}
+  \titleformat{\section}{\centering\normalfont\scshape}{\thesection.}{0.5em}{}
+  \titleformat{\subsection}{\normalfont\itshape}{\thesubsection.}{0.5em}{}
+  \titlespacing*{\section}{0pt}{1.4ex plus .4ex}{0.8ex}
+  \titlespacing*{\subsection}{0pt}{1.0ex plus .3ex}{0.5ex}
+  \renewcommand{\thesection}{\Roman{section}}
+  \renewcommand{\thesubsection}{\Alph{subsection}}
+  \renewcommand{\thetable}{\Roman{table}}
+  \usepackage[font=footnotesize,labelsep=period]{caption}
+  \captionsetup[figure]{name=Fig.}
+  \captionsetup[table]{name=TABLE,labelsep=newline,textfont=sc,justification=centering}
+  \newcommand{\IEEEauthorblockN}[1]{#1\\[2pt]}
+  \newcommand{\IEEEauthorblockA}[1]{{\small\itshape\begin{tabular}[t]{@{}c@{}}#1\end{tabular}}}
+  \newenvironment{IEEEkeywords}{\par\noindent\small\textbf{\textit{Index Terms}---}\bfseries}{\par\medskip}
+  \renewenvironment{abstract}{\par\noindent\small\textbf{\textit{Abstract}---}\bfseries}{\par\smallskip}
+  \pagestyle{plain}
+  \date{}
+\fi
+
+\ifieee\let\proof\relax\let\endproof\relax\fi % lets amsthm define proof under IEEEtran
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{bm}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{adjustbox}
+\usepackage{cite}
+\usepackage{xcolor}
+\usepackage{algorithm}
+\usepackage{algorithmic}
+\usepackage{tikz}
+\usetikzlibrary{positioning,arrows.meta,calc}
+\usepackage{placeins}
+\usepackage[hidelinks]{hyperref}
+\renewcommand{\topfraction}{0.92}
+\renewcommand{\bottomfraction}{0.6}
+\renewcommand{\textfraction}{0.06}
+\renewcommand{\floatpagefraction}{0.75}
+\renewcommand{\dbltopfraction}{0.92}
+\renewcommand{\dblfloatpagefraction}{0.75}
+\setcounter{topnumber}{4}
+\setcounter{bottomnumber}{2}
+\setcounter{totalnumber}{6}
+\setcounter{dbltopnumber}{3}
+
+\input{generated/macros.tex}
+
+\theoremstyle{plain}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\newtheorem{proposition}{Proposition}
+\newtheorem{corollary}{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}{Definition}
+\theoremstyle{remark}
+\newtheorem{remark}{Remark}
+
+\newcommand{\E}{\mathbb{E}}
+\newcommand{\Prob}{\mathbb{P}}
+\newcommand{\1}{\mathbf{1}}
+\newcommand{\clip}{\operatorname{clip}}
+\newcommand{\zs}{z_{\mathrm{sync}}}
+\newcommand{\zc}{z_{\mathrm{content}}}
+\newcommand{\zn}{z_{\mathrm{net}}}
+\newcommand{\dt}{\Delta_{\mathrm{tight}}}
+\newcommand{\ta}{t_a}
+\newcommand{\tc}{t_c}
+\newcommand{\ah}{\alpha_h}
+\newcommand{\abar}{\bar\alpha}
+\newcommand{\figdir}{generated/figures}
+\newcommand{\tabdir}{generated/tables}
+% a table that shrinks only if it is wider than the column
+\newcommand{\coltable}[1]{\begin{adjustbox}{max width=\columnwidth}\input{\tabdir/#1}\end{adjustbox}}
+\newcommand{\widetable}[1]{\begin{adjustbox}{max width=\textwidth}\input{\tabdir/#1}\end{adjustbox}}
+
+\begin{document}
+
+\title{ECHO: Separating Coordinated Inauthentic Behaviour from Grassroots Movements with Calibrated Neural Engines and Provable Error Bounds}
+
+\author{\IEEEauthorblockN{Vikas Y K}
+\IEEEauthorblockA{Department (to fill in), Institution (to fill in)\\
+City, Country\\
+email address}}
+% Add co-authors with further \IEEEauthorblockN / \IEEEauthorblockA blocks inside \author{...}, separated by \and.
+
+\maketitle
+
+\begin{abstract}
+Influence operations hide behind real-looking accounts and paraphrased text, while genuine movements also post together, about the same thing, at the same time. A detector that only measures togetherness therefore flags protests as campaigns. We present ECHO, a system that scores every candidate group of accounts on two separate axes: \emph{coordination} $C$, produced by a fusion neuron over timing, content and network evidence measured against random groups from the same topic, and \emph{authenticity} $A$, produced by a profile autoencoder and an LSTM sequence autoencoder whose thresholds are set by split-conformal calibration. A $2\times2$ decision rule with a human-review band maps $(C,A)$ to coordinated inauthentic behaviour (CIB), grassroots movement, organic activity, isolated fakes, or review. We prove (i) closed-form bounds on the synchrony of independent accounts, (ii) a jitter law that predicts how the synchrony of a campaign decays with timing noise, (iii) validity of the Monte Carlo permutation test, (iv) a conformal false-positive guarantee for each engine, (v) exponential bounds, in the group size, on the probability that a genuine movement is labelled CIB and that an inauthentic group escapes, and (vi) that perturbations smaller than the review band never swap a CIB verdict for a benign one. Every theorem is checked numerically, and the full system is evaluated on synthetic data with exact ground truth: across \NGroups{} labelled groups in \NDatasets{} datasets ECHO assigns the expected label at rate \SysAcc{}, with CIB recall \CibRec{} and a grassroots false-alarm rate of \GrassFalseCib{}.
+\end{abstract}
+
+\begin{IEEEkeywords}
+coordinated inauthentic behaviour, autoencoder, LSTM, attention, conformal prediction, permutation test, social media
+\end{IEEEkeywords}
+
+% =====================================================================================
+\section{Introduction}
+% =====================================================================================
+Coordinated inauthentic behaviour (CIB) is the use of many accounts, acting together and misrepresenting who they are, to make a message look more popular than it is. Platform takedowns and released datasets~\cite{seckin2025labeled} show that such operations increasingly use paraphrased text and aged or purchased accounts, which defeats detectors that look for copy-pasted posts or freshly created bots~\cite{cresci2017paradigm}. At the same time, coordination alone is not evidence of inauthenticity: a genuine protest, a fan community or a disaster response is highly synchronised, uses shared hashtags and links, and reshares the same viral posts~\cite{keller2020astroturfing}. A detector that equates ``acting together'' with ``fake'' produces false accusations against exactly the communities whose speech matters most.
+
+ECHO addresses this by separating the two questions. For each candidate group $G$ it estimates a coordination score $C(G)\in[0,1]$ (do these accounts act together more than chance would allow?) and an authenticity score $A(G)\in[0,1]$ (do the accounts look like independent real people?). Coordination without authenticity is CIB; coordination with authenticity is a grassroots movement. Three neural engines supply the evidence: a temporal engine (pairwise synchrony on a shared clock plus an LSTM sequence autoencoder over each account's own posting rhythm), a content engine (attention pooling over sentence embeddings), and an authenticity engine (a profile autoencoder trained only on genuine accounts).
+
+Because the cost of an error is asymmetric (a false CIB label against a real movement is worse than a missed campaign that is sent to human review), we analyse the decision rule formally. Our contributions are:
+\begin{itemize}
+\item A two-axis formulation with a review band, and a pipeline that measures every group statistic against random groups of the same size from the same topic and time window (Section~\ref{sec:method}).
+\item A theory of timing coordination: bounds on the synchrony of independent accounts (Theorem~\ref{thm:null}), an exact discretisation lemma, and a jitter law with an inverse-$\sigma$ asymptote and a critical jitter beyond which a campaign is indistinguishable from chance on average (Theorem~\ref{thm:jitter}, Corollary~\ref{cor:critical}).
+\item Statistical guarantees: a valid Monte Carlo permutation p-value (Theorem~\ref{thm:perm}), a conformal false-positive bound for each engine (Theorem~\ref{thm:conformal}), and Hoeffding bounds on wrongly labelling a genuine movement as CIB and on missing an inauthentic group (Theorems~\ref{thm:fa} and~\ref{thm:miss}).
+\item Properties of the learned components: permutation and padding invariance of the content network, strict convexity and a step-size condition for the fusion neuron, and label safety of the review band (Propositions~\ref{prop:attn}--\ref{prop:band}).
+\item A reproducible evaluation in which one script regenerates every figure, table and number in this paper (Section~\ref{sec:exp}).
+\end{itemize}
+
+% =====================================================================================
+\section{Related Work}
+% =====================================================================================
+\textbf{Bot detection.} Supervised classifiers over profile and activity features dominate account-level detection~\cite{cresci2017paradigm,feng2022twibot}. Hays et al.~\cite{hays2023simplistic} show that near-perfect scores on public benchmarks largely reflect how the datasets were collected and labelled, and that classifiers transfer poorly across datasets. ECHO therefore trains its account models only on genuine accounts (one-class anomaly detection~\cite{sakurada2014autoencoder,malhotra2016lstmed}) and does not need labelled bots to set its thresholds. On tabular features tree ensembles remain strong baselines~\cite{grinsztajn2022tree}, so every neural engine is compared with an Isolation Forest~\cite{liu2008isolation}.
+
+\textbf{Coordination detection.} Pacheco et al.~\cite{pacheco2021uncovering} build account networks from shared behavioural traces (co-retweets, shared links, synchronised hashtags) and cluster them; Keller et al.~\cite{keller2020astroturfing} use co-tweeting and co-retweeting to identify astroturfing. These methods measure coordination but do not separate it from authentic collective action. Seckin et al.~\cite{seckin2025labeled} release information operations together with same-topic control accounts, the comparison our random-group baseline imitates.
+
+\textbf{Statistical tools.} We rely on Monte Carlo permutation p-values~\cite{phipson2010permutation}, split-conformal calibration~\cite{vovk2005algorithmic,lei2018distribution,angelopoulos2023gentle}, including its use for outlier detection~\cite{bates2023testing}, and Hoeffding's inequality~\cite{hoeffding1963probability}. The content engine is an attention-based multiple-instance model~\cite{ilse2018attention} over sentence embeddings~\cite{reimers2019sbert}, and is a set function in the sense of Deep Sets~\cite{zaheer2017deepsets}.
+
+% =====================================================================================
+\section{Problem Formulation}\label{sec:problem}
+% =====================================================================================
+A post is a tuple $(u,t,x,\mathcal{H},\mathcal{U},r)$ with account $u$, time $t$, text $x$, hashtags $\mathcal{H}$, URLs $\mathcal{U}$ and an optional reshared parent $r$. We analyse one topic in a time window $[t_0,t_1)$; the \emph{pool} $\mathcal{P}$ is the set of accounts that posted on the topic in the window. A \emph{group} is a set $G\subseteq\mathcal{P}$ with $|G|=n$. Each group has a hidden type: CIB (coordinated and inauthentic), grassroots (coordinated and authentic), organic (neither), or isolated fakes (inauthentic but not coordinated).
+
+ECHO outputs $C(G),A(G)\in[0,1]$ and a label from $\{\text{CIB},\text{Grassroots},\text{Organic},\text{Isolated},\text{Review}\}$ using thresholds $\tc,\ta$ and a review half-width $b$ (in all experiments $\tc=\ta=0.5$ and $b=0.08$):
+\begin{equation}\label{eq:rule}
+\text{label}(C,A)=\begin{cases}
+\text{Organic} & \text{if } C<\tc-b,\ A\ge\ta,\\
+\text{Isolated} & \text{if } C<\tc-b,\ A<\ta,\\
+\text{Review} & \text{else if } |C-\tc|<b \text{ or } |A-\ta|<b,\\
+\text{Grassroots} & \text{else if } A\ge\ta+b,\\
+\text{CIB} & \text{else } (A\le\ta-b).
+\end{cases}
+\end{equation}
+The cases are checked in order, so a CIB label requires $C\ge\tc+b$ and $A\le\ta-b$.
+
+% =====================================================================================
+\section{The ECHO Method}\label{sec:method}
+% =====================================================================================
+Fig.~\ref{fig:overview} summarises the pipeline and Algorithm~\ref{alg:score} the scoring of one group.
+
+\begin{figure*}[t]
+\centering
+\begin{tikzpicture}[
+  box/.style={draw, rounded corners=2pt, align=center, font=\footnotesize, inner sep=3pt, minimum height=1.05cm, execute at begin node={\hyphenpenalty=10000\relax}},
+  coord/.style={box, fill=blue!7},
+  auth/.style={box, fill=green!8},
+  dec/.style={box, fill=gray!12},
+  arr/.style={-{Stealth[length=4pt]}, thick, gray!70!black}]
+\node[box, text width=1.7cm] (in) at (0,0) {posts and accounts\\in window $[t_0,t_1)$};
+\node[box, text width=2.6cm] (g) at (2.85,0) {account graph:\\co-link, co-repost,\\co-timing, text;\\keep $w\ge2$};
+\node[box, text width=1.5cm] (cl) at (5.45,0) {Louvain\\clusters $G$};
+\node[coord, text width=3.4cm] (st) at (8.55,0.95) {statistics vs.\ $R$ random same-topic groups: $\zs$, $\zc$, $\dt$, $\zn$;\\attention network $\kappa$};
+\node[coord, text width=2.7cm] (fu) at (12.35,0.95) {fusion neuron\\$C=\sigma(\bm w^{\top}\bm\phi+b_0)$};
+\node[auth, text width=3.4cm] (en) at (8.55,-0.95) {per account: profile autoencoder and rhythm LSTM autoencoder; conformal thresholds give flags $f_u$};
+\node[auth, text width=2.7cm] (au) at (12.35,-0.95) {$A=\clip(1-F-\ah h)$};
+\node[dec, text width=2.1cm] (de) at (15.8,0) {$2\times2$ rule with review band:\\CIB / Grassroots / Organic / Isolated / Review};
+\draw[arr] (in) -- (g);
+\draw[arr] (g) -- (cl);
+\draw[arr] (cl.east) -- ++(0.3,0) |- (st.west);
+\draw[arr] (cl.east) -- ++(0.3,0) |- (en.west);
+\draw[arr] (st) -- (fu);
+\draw[arr] (en) -- (au);
+\draw[arr] (fu.east) -- ++(0.25,0) |- ($(de.west)+(0,0.25)$);
+\draw[arr] (au.east) -- ++(0.25,0) |- ($(de.west)+(0,-0.25)$);
+\end{tikzpicture}
+\caption{ECHO pipeline. The upper branch (blue) measures coordination against random groups from the same topic and window; the lower branch (green) measures authenticity with one-class neural engines whose thresholds are conformally calibrated.}
+\label{fig:overview}
+\end{figure*}
+
+\subsection{Account graph and candidate groups}
+For accounts $u\ne v$ the edge weight counts independent signals of acting together:
+\begin{equation}\label{eq:weight}
+\begin{aligned}
+w_{uv}={}&N^{\mathrm{link}}_{uv}+N^{\mathrm{repost}}_{uv}+\tfrac12\max_{g\in\{0,1\}}N^{\mathrm{time},g}_{uv}\\
+&+\tfrac12\,\1[\exists\ \text{a post pair with}\ \cos\ge0.9],
+\end{aligned}
+\end{equation}
+where $N^{\mathrm{link}}$ and $N^{\mathrm{repost}}$ count shared URLs and shared reshared parents, and $N^{\mathrm{time},g}$ counts (hashtag, slot) cells in which both accounts posted, using slots of width $\Delta_g=60$\,s on grid $g$; grid~1 is offset by $\Delta_g/2$. URL, parent and cell groups larger than 300 accounts are skipped. Only edges with $w_{uv}\ge2$ (two independent signals) are kept, and Louvain community detection~\cite{blondel2008louvain} yields candidate clusters of at least five accounts.
+
+\subsection{Group statistics against a same-topic baseline}
+\emph{Synchrony.} Time is split into $B=\lceil(t_1-t_0)/\Delta\rceil$ bins of $\Delta=30$\,s. The activity set of $u$ is dilated by $k=1$ bin on each side, giving $X_u\subseteq\{1,\dots,B\}$, and
+\begin{equation}\label{eq:sync}
+S(G)=\frac{1}{n(n-1)}\sum_{u\ne v\in G}J(X_u,X_v),\qquad J(X,Y)=\frac{|X\cap Y|}{|X\cup Y|}.
+\end{equation}
+\emph{Tightness} $T(G)$ is the share of the group's posts that have a post from a different member within $\pm10$\,s. \emph{Content similarity} $m(G)$ is the mean pairwise cosine of the post embeddings (computed in linear time by Lemma~\ref{lem:cos}). \emph{Network cohesion} $N(G)$ is the mean of edge density, the share of the group's reshares that point inside the group, and the share of URL posts whose URL another member also posted.
+
+Each statistic is compared with $R=200$ random groups $G_1,\dots,G_R$ of the same size drawn from the pool ($50$ for the slower $T$ and $N$): $z_X=(X(G)-\bar X_R)/\max(s_R,\epsilon)$ with $\epsilon=0.01$ ($0.02$ for $N$), and $\dt=T(G)-\bar T_R$. Because the baseline comes from the same topic and window, popularity of the topic alone does not raise any $z$-score.
+
+\subsection{Neural engines}
+\emph{Authenticity (profile) autoencoder.} Ten standardised profile features (log account age, log followers and following, their balance, log posts per day, bio length, avatar, name length, digit fraction and character entropy) pass through an undercomplete autoencoder $10\!\to\!32\!\to\!16\!\to\!4\!\to\!16\!\to\!32\!\to\!10$ with ReLU activations, trained with mean squared error on genuine accounts only. The anomaly score is the reconstruction error $e(\bm x)=\tfrac{1}{10}\|\bm x-\hat{\bm x}\|^2$.
+
+\emph{Temporal (rhythm) LSTM autoencoder.} The last $L\le64$ inter-post gaps of an account are encoded as $\bm x_t=(\log(1+g_t)/\log(1+\text{1\,yr}),\ \sin\theta_t,\ \cos\theta_t)$ with $\theta_t$ the hour angle. A two-layer LSTM~\cite{hochreiter1997lstm} encoder (hidden size 64) maps the sequence to a 32-dimensional code, which a two-layer LSTM decoder unrolls back to $\hat{\bm x}_{1:T}$. Sequences are right-padded, and the loss is the masked error $\ell=\frac{1}{L}\sum_{t\le L}\tfrac13\|\hat{\bm x}_t-\bm x_t\|^2$ minimised by backpropagation through time on genuine accounts with Adam~\cite{kingma2015adam}. Accounts with fewer than eight gaps are not scored.
+
+\emph{Content attention network.} For the embeddings $\bm e_1,\dots,\bm e_N$ of a group's posts with validity mask $\mu_i\in\{0,1\}$, scores $a_i=\bm v^{\top}\tanh(\bm U\bm e_i+\bm c)$ are masked ($a_i=-\infty$ if $\mu_i=0$), $\beta=\operatorname{softmax}(a)$, and the pooled vector $\sum_i\beta_i\bm e_i$ is concatenated with the masked mean cosine $m$ and passed through a two-layer perceptron to give $\kappa=\Prob(\text{templated}\mid G)$. The weights $\beta_i$ select the evidence posts shown to analysts. The network is trained with binary cross-entropy on synthetic templated and organic clusters.
+
+\emph{Baselines and calibration.} Each neural engine has a non-neural fallback: an Isolation Forest~\cite{liu2008isolation} on the same profile features, an Isolation Forest on five gap statistics, and the plain mean cosine. Every anomaly score $s$ is divided by a threshold $\tau$ set by split-conformal calibration on held-out genuine accounts at level $\alpha=0.025$ (Theorem~\ref{thm:conformal}), so that $r=s/\tau>1$ means anomalous.
+
+\subsection{Coordination and authenticity scores}
+The fusion input is $\bm\phi(G)=\big(\tfrac15\bar z_{\mathrm{sync}},\ \tfrac15\bar z_{\mathrm{content}},\ \dt,\ \tfrac15\bar z_{\mathrm{net}},\ \kappa-\tfrac12\big)$, where $\bar z$ denotes $z$ clipped to $[-5,10]$, and
+\begin{equation}\label{eq:fusion}
+C(G)=\sigma(\bm w^{\top}\bm\phi(G)+b_0).
+\end{equation}
+The parameters minimise the class-balanced, $\ell_2$-regularised cross-entropy $\mathcal{L}(\bm\theta)$ of Proposition~\ref{prop:fusion} by full-batch gradient descent, with target~1 for coordinated groups (CIB, grassroots, paid) and~0 for random organic groups. $C$ therefore measures coordination only; it does not judge authenticity.
+
+An account is \emph{assessable} if it has profile data or at least eight history gaps, and is \emph{flagged}, $f_u=\1[\max(r^{\mathrm{prof}}_u,r^{\mathrm{rhy}}_u)>1]$, if either engine finds it anomalous. With $F(G)$ the flagged share of assessable members and $h(G)\in[0,1]$ a group homogeneity score (the mean of $e^{-\mathrm{sd}(\text{creation day})/30}$, the largest share of digit-heavy usernames with a common template, and the share without avatar),
+\begin{equation}\label{eq:auth}
+A(G)=\clip_{[0,1]}\big(1-F(G)-\ah\,h(G)\big),\qquad \ah=0.3.
+\end{equation}
+If no member is assessable, $A=0.5$, which lies inside the review band, so ECHO defers instead of guessing.
+
+\begin{algorithm}[t]
+\caption{Scoring one candidate group $G$}\label{alg:score}
+\begin{algorithmic}[1]
+\small
+\REQUIRE group $G$, pool $\mathcal{P}$, engines, fusion $(\bm w,b_0)$
+\STATE draw $R$ random groups $G_r\subseteq\mathcal{P}$ with $|G_r|=|G|$
+\STATE $\zs,\zc,\zn\gets$ $z$-scores of $S,m,N$ against $\{G_r\}$; $\dt\gets T(G)-\bar T_R$
+\STATE $\kappa\gets$ attention network on the embeddings of $G$'s posts
+\STATE $C\gets\sigma(\bm w^{\top}\bm\phi(G)+b_0)$ \hfill (Eq.~\ref{eq:fusion})
+\FORALL{assessable $u\in G$}
+\STATE $f_u\gets\1[\max(s^{\mathrm{prof}}_u/\tau^{\mathrm{prof}},\,s^{\mathrm{rhy}}_u/\tau^{\mathrm{rhy}})>1]$
+\ENDFOR
+\STATE $A\gets\clip(1-F-\ah h)$, or $0.5$ if no member is assessable
+\RETURN $C$, $A$, label$(C,A)$ by Eq.~\eqref{eq:rule}, evidence posts by $\beta$
+\end{algorithmic}
+\end{algorithm}
+
+% =====================================================================================
+\section{Theoretical Analysis}\label{sec:theory}
+% =====================================================================================
+\subsection{Timing coordination}
+
+\begin{lemma}[Dual-grid co-timing]\label{lem:grid}
+Let two posts have times $x<y$ and let slot $g\in\{0,1\}$ of time $t$ be $\lfloor(t+g\Delta_g/2)/\Delta_g\rfloor$. If $y-x<\Delta_g/2$, the posts share a slot on at least one grid. If $y-x\ge\Delta_g$, they share a slot on neither grid.
+\end{lemma}
+\begin{proof}
+The slot boundaries of grid~0 are the multiples of $\Delta_g$ and those of grid~1 are shifted by $\Delta_g/2$, so the union of boundaries is a lattice of spacing $\Delta_g/2$ that alternates between the grids. Two posts fall in different slots of a grid exactly when a boundary of that grid lies in $(x,y]$. A half-open interval of length less than $\Delta_g/2$ contains at most one point of the union lattice, so at most one grid is cut and the other keeps both posts in one slot. If $y-x\ge\Delta_g$, $(x,y]$ contains a boundary of each grid.
+\end{proof}
+
+A single grid would miss bursts that straddle a boundary; Lemma~\ref{lem:grid} shows that two offset grids catch every pair closer than $\Delta_g/2$ while never linking posts further apart than $\Delta_g$.
+
+\begin{theorem}[Synchrony of independent accounts]\label{thm:null}
+Let the dilated activity sets $X_u,X_v$ be independent and uniformly distributed over the $a$-element subsets of $\{1,\dots,B\}$. Then
+\begin{equation}
+\frac{a}{2B-a}\ \le\ \E\,J(X_u,X_v)\ \le\ \frac{a}{B},
+\end{equation}
+and the same bounds hold for $\E\,S(G)$ for any group of such accounts.
+\end{theorem}
+\begin{proof}
+Let $I=|X_u\cap X_v|$. Given $X_u$, $I$ is hypergeometric with mean $a^2/B$, so $\E I=a^2/B$. Since $|X_u|=|X_v|=a$, $J=f(I)$ with $f(i)=i/(2a-i)$ on $[0,a]$. Upper bound: $2a-I\ge a$, hence $J\le I/a$ and $\E J\le\E I/a=a/B$. Lower bound: $f''(i)=4a/(2a-i)^3>0$, so $f$ is convex and Jensen's inequality gives $\E J\ge f(\E I)=\frac{a^2/B}{2a-a^2/B}=\frac{a}{2B-a}$. The statement for $S(G)$ follows by linearity of expectation over pairs.
+\end{proof}
+
+\begin{lemma}[Exact discretisation under random phase]\label{lem:phase}
+Let two posts be $d\ge0$ seconds apart, and let the bin grid have a phase uniform on $[0,\Delta)$. The number $o$ of bins shared by their $k$-dilated bin sets satisfies $\E\,o=\max(0,c-d)/\Delta$, where $c=(2k+1)\Delta$.
+\end{lemma}
+\begin{proof}
+Write $d/\Delta=m+\vartheta$ with $m\in\mathbb{N}$ and $\vartheta\in[0,1)$. The bin indices of the posts differ by $D\in\{m,m+1\}$, and under a uniform phase $\Prob(D=m+1)=\vartheta$, so $\E D=d/\Delta$. The dilated sets share $o=\max(0,2k+1-D)$ bins. If $m\le2k$, both possible values of $D$ give $o=2k+1-D\ge0$, which is linear in $D$, so $\E o=2k+1-d/\Delta=(c-d)/\Delta$ and $d<c$. If $m\ge2k+1$, then $o=0$ and $d\ge c$.
+\end{proof}
+
+\begin{theorem}[Jitter law]\label{thm:jitter}
+A campaign posts in $W$ waves; in wave $w$ every member posts once at $\tau_w+\varepsilon_{u,w}$ with $\varepsilon_{u,w}\stackrel{\text{iid}}{\sim}\mathcal{N}(0,\sigma^2)$. Assume that the dilated bins of different waves do not overlap and that each wave meets the grid at an independent uniform phase. With $s=\sqrt2\,\sigma$, $c=(2k+1)\Delta$ and
+\begin{equation}\label{eq:overlap}
+\bar o(\sigma)=\frac{1}{\Delta}\Big[2c\big(\Phi(c/s)-\tfrac12\big)-\frac{2s}{\sqrt{2\pi}}\big(1-e^{-c^2/(2s^2)}\big)\Big],
+\end{equation}
+define $J_\infty(\sigma)=\bar o/\big(2(2k+1)-\bar o\big)$. Then for every pair of members $\E J\ge J_\infty(\sigma)$, and $J\to J_\infty(\sigma)$ almost surely as $W\to\infty$. Both statements hold for $S(G)$.
+\end{theorem}
+\begin{proof}
+For one wave, $\delta=\varepsilon_{u,w}-\varepsilon_{v,w}\sim\mathcal{N}(0,s^2)$. By Lemma~\ref{lem:phase}, the expected overlap given $\delta$ is $\max(0,c-|\delta|)/\Delta$, and
+\begin{align*}
+\E\max(0,c-|\delta|)&=2\!\int_0^c\!(c-t)\varphi_s(t)\,dt\\
+&=2c\big(\Phi(c/s)-\tfrac12\big)-2\!\int_0^c\! t\varphi_s(t)\,dt,
+\end{align*}
+with $\int_0^c t\varphi_s(t)\,dt=\frac{s}{\sqrt{2\pi}}(1-e^{-c^2/(2s^2)})$, which gives~\eqref{eq:overlap}. Because waves do not overlap, each account occupies exactly $W(2k+1)$ bins and $I=\sum_w o_w$ with independent, bounded $o_w$ of mean $\bar o$. Hence $J=I/(2W(2k+1)-I)=g(I)$ with $g$ convex as in Theorem~\ref{thm:null}, and Jensen gives $\E J\ge g(W\bar o)=J_\infty$. By the strong law of large numbers $I/W\to\bar o$ almost surely, and $J=(I/W)/(2(2k+1)-I/W)$ is continuous in $I/W$.
+\end{proof}
+
+As $\sigma\to0$, $\bar o\to2k+1$ and $J_\infty\to1$. The opposite limit gives a simple law and a detectability threshold.
+
+\begin{corollary}[Inverse jitter law and critical jitter]\label{cor:critical}
+As $\sigma\to\infty$,
+\begin{equation}
+J_\infty(\sigma)=\frac{\kappa_J}{\sigma}\big(1+O(\Delta/\sigma)\big),\qquad \kappa_J=\frac{(2k+1)\Delta}{4\sqrt\pi}.
+\end{equation}
+$J_\infty$ is strictly decreasing in $\sigma$, so for a background with $a$ active bins out of $B$ there is a unique $\sigma^\ast$ with $J_\infty(\sigma^\ast)=a/B$, the upper bound of Theorem~\ref{thm:null}, and $\sigma^\ast\approx\kappa_J B/a$. A campaign with $\sigma<\sigma^\ast$ has limiting synchrony above the largest expected synchrony of independent accounts.
+\end{corollary}
+\begin{proof}
+Expanding~\eqref{eq:overlap} in $c/s$ with $\Phi(x)-\frac12=\frac{x}{\sqrt{2\pi}}(1-\frac{x^2}{6}+\dots)$ and $1-e^{-x^2/2}=\frac{x^2}{2}-\frac{x^4}{8}+\dots$ gives $\Delta\bar o=\frac{c^2}{s\sqrt{2\pi}}\big(1-\frac{c^2}{12s^2}+\dots\big)$. Then $J_\infty=\frac{\bar o}{2(2k+1)}\big(1+O(\bar o)\big)$ and $\frac{\bar o}{2(2k+1)}=\frac{(2k+1)\Delta}{2\sqrt2\sqrt{2\pi}\,\sigma}=\frac{\kappa_J}{\sigma}$ to leading order. Monotonicity: $\E\max(0,c-s|Z|)$ with $Z\sim\mathcal{N}(0,1)$ is strictly decreasing in $s$, and $x\mapsto x/(2(2k+1)-x)$ is increasing.
+\end{proof}
+
+For ECHO ($\Delta=30$\,s, $k=1$), $\kappa_J=\SyncInvConst$\,s; at $\sigma=480$\,s the asymptote is within \SyncInvRelErr\% of the exact value. With the organic background of our generator ($a=\SyncOrganicA$, $B=\SyncNullB$), $\sigma^\ast=\SyncSigmaStar$\,s (approximation: \SyncSigmaStarApprox\,s).
+
+\subsection{Testing against random groups}
+
+\begin{lemma}[Linear-time mean cosine]\label{lem:cos}
+For vectors $\bm e_1,\dots,\bm e_n$, $\sum_{i\ne j}\bm e_i^{\top}\bm e_j=\|\sum_i\bm e_i\|^2-\sum_i\|\bm e_i\|^2$; for unit vectors the mean pairwise cosine is $(\|\sum_i\bm e_i\|^2-n)/(n(n-1))$, computable in $O(nd)$ instead of $O(n^2d)$.
+\end{lemma}
+\begin{proof}
+Expand $\|\sum_i\bm e_i\|^2=\sum_i\|\bm e_i\|^2+\sum_{i\ne j}\bm e_i^{\top}\bm e_j$.
+\end{proof}
+
+\begin{theorem}[Monte Carlo permutation p-value]\label{thm:perm}
+Let $T$ be any group statistic. Under $H_0$: $G$ is a uniformly random size-$n$ subset of $\mathcal{P}$, independent of $G_1,\dots,G_R$ drawn the same way, the value
+\begin{equation}
+\hat p=\frac{1+\#\{r: T(G_r)\ge T(G)\}}{R+1}
+\end{equation}
+satisfies $\Prob(\hat p\le u)\le u$ for all $u\in[0,1]$, ties included, and $\hat p\ge1/(R+1)$.
+\end{theorem}
+\begin{proof}
+Write $T_0=T(G)$, $T_r=T(G_r)$; under $H_0$ the $R+1$ values are i.i.d., hence exchangeable. Let $j=\lfloor u(R+1)\rfloor$; then $\hat p\le u$ iff $K_0\le j-1$, where $K_i=\#\{i'\ne i: T_{i'}\ge T_i\}$. At most $j$ indices can have $K_i\le j-1$: among any $j+1$ indices, the one with the smallest value has at least $j$ others at or above it. By exchangeability $\Prob(K_0\le j-1)=\frac{1}{R+1}\E\,\#\{i:K_i\le j-1\}\le\frac{j}{R+1}\le u$.
+\end{proof}
+
+ECHO uses $z$-scores as fusion inputs and reports $\hat p$ with the evidence; Theorem~\ref{thm:perm} guarantees that $\hat p$ is a valid p-value for a group fixed in advance~\cite{phipson2010permutation}.
+
+\subsection{Calibrated engines and group-level error bounds}
+
+\begin{theorem}[Conformal false-positive rate]\label{thm:conformal}
+Let $s_1,\dots,s_m$ be the anomaly scores of calibration genuine accounts and $s_{m+1}$ that of a new genuine account, exchangeable. With $q=\lceil(1-\alpha)(m+1)\rceil$ and $\tau=s_{(q)}$ (the $q$-th smallest; $\tau=\infty$ if $q>m$), $\Prob(s_{m+1}>\tau)\le\alpha$. If the scores are almost surely distinct, also $\Prob(s_{m+1}>\tau)\ge\alpha-\frac{1}{m+1}$.
+\end{theorem}
+\begin{proof}
+$s_{m+1}>s_{(q)}$ means that at least $q$ of the other $m$ scores are strictly smaller than $s_{m+1}$. As in the proof of Theorem~\ref{thm:perm}, at most $m+1-q$ of the $m+1$ indices can have this property, so by exchangeability the probability is at most $\frac{m+1-q}{m+1}\le\alpha$. With distinct scores exactly $m+1-q$ indices have it, and $q<(1-\alpha)(m+1)+1$.
+\end{proof}
+
+The guarantee is marginal: it averages over the draw of the calibration set~\cite{vovk2005algorithmic,angelopoulos2023gentle}. By the union bound, a genuine account is flagged by either engine with probability at most $\abar=2\alpha=\AlphaBar$.
+
+\begin{theorem}[Grassroots false-alarm bound]\label{thm:fa}
+Let $G$ consist of $n$ assessable genuine accounts whose flags are independent with $\Prob(f_u=1)\le\abar$, and let $h(G)\le h_0$. If $\delta=1-\ta+b-\ah h_0-\abar>0$, then
+\begin{equation}
+\Prob\big(\text{label}(G)=\text{CIB}\big)\le\Prob\big(A(G)\le\ta-b\big)\le e^{-2n\delta^2},
+\end{equation}
+whatever the coordination score $C(G)$.
+\end{theorem}
+\begin{proof}
+A CIB label requires $A\le\ta-b$ by~\eqref{eq:rule}. Since $\ta-b\in(0,1)$, clipping does not matter and $A\le\ta-b$ implies $F\ge1-\ta+b-\ah h\ge\abar+\delta$. $F$ is the mean of $n$ independent $\{0,1\}$ variables with mean $\mu\le\abar$, so Hoeffding's inequality~\cite{hoeffding1963probability} gives $\Prob(F-\mu\ge\abar+\delta-\mu)\le e^{-2n(\abar+\delta-\mu)^2}\le e^{-2n\delta^2}$.
+\end{proof}
+
+\begin{theorem}[Inauthentic-group detection bound]\label{thm:miss}
+Let $G$ consist of $n$ assessable inauthentic accounts with independent flags and $\Prob(f_u=1)\ge\beta>f^\ast:=1-\ta+b$. Then $\Prob(A(G)>\ta-b)\le e^{-2n(\beta-f^\ast)^2}$. Consequently, if $C(G)\ge\tc+b$, $G$ is labelled CIB with probability at least $1-e^{-2n(\beta-f^\ast)^2}$.
+\end{theorem}
+\begin{proof}
+$A>\ta-b$ implies $F<1-\ta+b-\ah h\le f^\ast$ because $h\ge0$. Hoeffding's lower tail with $\E F\ge\beta$ gives $\Prob(F<f^\ast)\le e^{-2n(\beta-f^\ast)^2}$. If $C\ge\tc+b$ and $A\le\ta-b$, rule~\eqref{eq:rule} returns CIB.
+\end{proof}
+
+With $\ta=0.5$, $b=0.08$ and $\ah=0.3$, $f^\ast=\FStar$; Theorem~\ref{thm:fa} needs $\abar+\ah h_0<\FStar$, which holds for every $h_0\in[0,1]$ when $\abar=\AlphaBar$. Both bounds decay exponentially in the group size: larger groups are judged more reliably, which matches the intuition that a single odd account should not condemn a movement.
+
+\subsection{Properties of the learned components}
+
+\begin{proposition}[Set invariance of the content network]\label{prop:attn}
+In evaluation mode the output $\kappa$ of the content network is (i) invariant to any permutation of the posts and (ii) unchanged by appending padded rows with $\mu_i=0$, whatever their content.
+\end{proposition}
+\begin{proof}
+Masked scores are $-\infty$, so padded rows receive weight exactly $0$ in the softmax, and the softmax is permutation-equivariant; hence $\sum_i\beta_i\bm e_i$ is invariant. The masked mean cosine sums over all valid pairs (Lemma~\ref{lem:cos}), and masked rows are zeroed before the sum. The head is applied to these invariant quantities; dropout is inactive at evaluation.
+\end{proof}
+
+\begin{proposition}[Fusion training]\label{prop:fusion}
+Let $\tilde{\bm\phi}_i=(\bm\phi_i,1)$, $\bm\theta=(\bm w,b_0)$, $p_i=\sigma(\bm\theta^{\top}\tilde{\bm\phi}_i)$, class weights $\omega_i>0$, $\lambda>0$, and
+\[
+\mathcal{L}(\bm\theta)=-\frac1N\sum_i\omega_i\big[y_i\log p_i+(1-y_i)\log(1-p_i)\big]+\frac\lambda2\|\bm w\|^2 .
+\]
+If both classes occur, $\mathcal{L}$ is strictly convex and coercive, so it has a unique minimiser $\bm\theta^\ast$; $\nabla^2\mathcal{L}\preceq L_{\mathrm{emp}}\bm I$ with $L_{\mathrm{emp}}=\lambda_{\max}\big(\frac{1}{4N}\sum_i\omega_i\tilde{\bm\phi}_i\tilde{\bm\phi}_i^{\top}+\lambda\,\mathrm{diag}(1,\dots,1,0)\big)$; and gradient descent with $\eta\le1/L_{\mathrm{emp}}$ decreases $\mathcal{L}$ at every step with $\mathcal{L}(\bm\theta_t)-\mathcal{L}(\bm\theta^\ast)\le\|\bm\theta_0-\bm\theta^\ast\|^2/(2\eta t)$.
+\end{proposition}
+\begin{proof}
+$\nabla^2\mathcal{L}=\frac1N\sum_i\omega_ip_i(1-p_i)\tilde{\bm\phi}_i\tilde{\bm\phi}_i^{\top}+\lambda\,\mathrm{diag}(1,\dots,1,0)$. For $\bm v=(\bm u,v_0)\ne\bm0$, $\bm v^{\top}\nabla^2\mathcal{L}\,\bm v=\frac1N\sum_i\omega_ip_i(1-p_i)(\bm\phi_i^{\top}\bm u+v_0)^2+\lambda\|\bm u\|^2$, which is positive if $\bm u\ne\bm0$ and equals $v_0^2\frac1N\sum_i\omega_ip_i(1-p_i)>0$ otherwise. The regulariser makes $\mathcal{L}\to\infty$ as $\|\bm w\|\to\infty$; for bounded $\bm w$ and $|b_0|\to\infty$ the loss of one class grows linearly. Since $p(1-p)\le\frac14$, the Hessian bound follows, and the rate is the standard result for $L$-smooth convex functions~\cite{nesterov2004introductory}.
+\end{proof}
+
+\begin{proposition}[Label safety of the review band]\label{prop:band}
+Let $|C'-C|<b$ and $|A'-A|<b$. If label$(C,A)=$ CIB then label$(C',A')\in\{\text{CIB},\text{Review}\}$; if label$(C,A)=$ Grassroots then label$(C',A')\in\{\text{Grassroots},\text{Review}\}$; and an Organic or Isolated label never becomes CIB or Grassroots.
+\end{proposition}
+\begin{proof}
+CIB means $C\ge\tc+b$ and $A\le\ta-b$, so $C'>\tc$ (the first case of~\eqref{eq:rule} is impossible) and $A'<\ta$ (Grassroots is impossible); the remaining labels are CIB and Review. Grassroots means $C\ge\tc+b$ and $A\ge\ta+b$, so $C'>\tc$ and $A'>\ta$, which excludes Organic, Isolated and CIB. Organic and Isolated mean $C<\tc-b$, so $C'<\tc$, while CIB and Grassroots both need $C'\ge\tc+b$.
+\end{proof}
+
+Proposition~\ref{prop:band} means that any score error smaller than $b$ (for example, sampling noise in the random baseline) can delay a verdict by sending it to review, but can never turn an accusation into an acquittal or the reverse.
+
+% =====================================================================================
+\section{Experiments}\label{sec:exp}
+% =====================================================================================
+\begin{figure}[!t]
+\centering
+\includegraphics[width=\columnwidth]{\figdir/fig_sync_theory.pdf}
+\caption{Group synchrony against timing jitter. Line: the jitter law $J_\infty(\sigma)$ (Theorem~\ref{thm:jitter}); markers: simulated campaigns (mean $\pm$ s.d.); grey band: the bounds of Theorem~\ref{thm:null} for independent accounts. Dotted lines mark the jitter of three campaign types in our generator.}
+\label{fig:sync}
+\end{figure}
+
+\begin{figure*}[!t]
+\centering
+\begin{minipage}[b]{0.585\textwidth}\centering
+\includegraphics[width=\linewidth]{\figdir/fig_permutation.pdf}
+\caption{Permutation test. (a) Synchrony of each candidate cluster (dot) against $R$ random same-size groups from the same topic (box). (b) Distribution of $\hat p$ when the null hypothesis is true (Theorem~\ref{thm:perm}).}
+\label{fig:perm}
+\end{minipage}\hfill
+\begin{minipage}[b]{0.385\textwidth}\centering
+\includegraphics[width=\linewidth]{\figdir/fig_calibration.pdf}
+\caption{Conformal calibration (Theorem~\ref{thm:conformal}): false-positive rate on held-out genuine accounts against the nominal level, averaged over \CalibK{} random calibration/test splits (95\% intervals).}
+\label{fig:calib}
+\end{minipage}
+\end{figure*}
+
+\begin{figure*}[!t]
+\centering
+\includegraphics[width=0.8\textwidth]{\figdir/fig_bounds.pdf}
+\caption{Group-level error bounds against group size. (a) Probability that a group of genuine accounts gets $A\le\ta-b$ (needed for a CIB label): Theorem~\ref{thm:fa} with the worst-case and the observed homogeneity, and the empirical rate. (b) Probability that an inauthentic group escapes ($A>\ta-b$): Theorem~\ref{thm:miss} and the empirical rate.}
+\label{fig:bounds}
+\end{figure*}
+
+\subsection{Setup}
+\emph{Data.} Real CIB labels are scarce and noisy~\cite{hays2023simplistic}, and the theorems above need exact ground truth to be checked, so we use a generator with known labels. Each dataset covers a $180$-minute window on one of four topics and contains organic accounts posting independently, a grassroots movement reacting to an event (burst with exponential decay, reshares of viral posts, a share of newly created accounts), and four campaign types: new fake accounts with identical text ($\sigma=3$\,s), paraphrased text ($\sigma=5$\,s), bought aged accounts with paraphrased text ($\sigma=20$\,s), and paid real people following a script ($\sigma=240$\,s). Every account also receives a posting history before the window.
+
+\emph{Protocol.} The account engines are trained on a separate population of \NGenuine{} genuine and \NBots{} inauthentic accounts: genuine accounts are split 60/15/25\% into fitting, calibration ($m=\NCal$) and test, and all inauthentic accounts are test-only. The content network is trained on clusters from two topics, selected on a third and tested on the unseen topic \ContTestTopic. The fusion neuron is fitted on \FusionN{} groups (\FusionPos{} coordinated) from datasets that are not reused. The end-to-end evaluation uses \NGroups{} groups from \NDatasets{} further datasets: every candidate cluster found by the graph, labelled by the majority scenario of its members, plus random groups of 10--80 organic accounts as negatives. The expected label is CIB for campaigns (including paid people), Grassroots for movements and Organic for random groups.
+
+\emph{Run configuration.} The numbers in this version come from a \RunMode{} run of \texttt{paper/run\_experiments.py} (engines: \EnginesMode; text encoder: \EncoderName; generated \GeneratedOn). A dash (--) marks a quantity that needs the neural engines. Rerunning the script regenerates every figure, table and number.
+
+\subsection{Verifying the theory}
+\begin{table}[!t]
+\caption{Jitter law (Theorem~\ref{thm:jitter}) against simulation}
+\label{tab:sync}
+\centering\footnotesize
+\coltable{tab_sync_theory}
+\end{table}
+
+\emph{Theorem~\ref{thm:null}.} For $a=\SyncNullA$ active bins out of $B=\SyncNullB$, the bounds are $[\SyncNullLo,\SyncNullHi]$ and the simulated mean synchrony of independent accounts is \SyncNullMean. For realistic organic accounts from the generator ($\bar a=\SyncOrganicA$, plug-in bounds $[\SyncOrganicLo,\SyncOrganicHi]$) the mean is \SyncOrganicMean, the grey band in Fig.~\ref{fig:sync}.
+
+\emph{Theorem~\ref{thm:jitter}.} Fig.~\ref{fig:sync} and Table~\ref{tab:sync} compare $J_\infty(\sigma)$ with simulated campaigns. The theorem predicts $\E J\ge J_\infty$ for every $W$, with equality only in the limit: long campaigns ($W=30$) agree with $J_\infty$ to within \SyncMaxRelErr\%, while short campaigns ($W=4$) lie above it where the Jensen gap is large compared with the simulation error, that is, at large $\sigma$. The law predicts $J_\infty=\SyncTheoryFive$ for fake-account campaigns ($\sigma=5$\,s), \SyncTheoryTwenty{} for bought accounts ($\sigma=20$\,s) and \SyncTheoryPaid{} for paid people ($\sigma=240$\,s).
+
+\begin{table}[!t]
+\caption{Permutation test on the demonstration dataset}
+\label{tab:perm}
+\centering\footnotesize
+\coltable{tab_permutation}
+\end{table}
+
+\emph{Theorem~\ref{thm:perm}.} Fig.~\ref{fig:perm}a and Table~\ref{tab:perm} compare each candidate cluster of a demonstration dataset with its null distribution; with $R=\PermR$ draws the smallest attainable p-value is \PermMinP. When $G$ itself is drawn at random ($H_0$ true), the rejection rates over \PermHzeroTrials{} trials are \PermTypeIErr{} at level $0.05$ and \PermTypeIErrTen{} at level $0.10$, with binomial standard errors \PermSeFive{} and \PermSeTen{} at the nominal levels; Fig.~\ref{fig:perm}b shows the distribution of $\hat p$ under $H_0$.
+
+\emph{Theorem~\ref{thm:conformal}.} Fig.~\ref{fig:calib} compares the false-positive rate of each engine, averaged over \CalibK{} random calibration/test splits, with the nominal level; the largest excess of the mean over $\alpha$ is \CalibWorstExcess. A single split can exceed $\alpha$, because the guarantee holds on average over calibration sets.
+
+\begin{figure*}[!t]
+\centering
+\includegraphics[width=\textwidth]{\figdir/fig_roc.pdf}
+\caption{ROC curves of the three engines on held-out data. Solid: neural engine; dashed: non-neural baseline. The content engine is tested on a topic not seen in training.}
+\label{fig:roc}
+\end{figure*}
+
+\begin{figure*}[!t]
+\centering
+\includegraphics[width=\textwidth]{\figdir/fig_training.pdf}
+\caption{Training curves of the neural engines: validation reconstruction error of the profile autoencoder and of the rhythm LSTM autoencoder, and validation accuracy of the attention network.}
+\label{fig:training}
+\end{figure*}
+
+\emph{Theorems~\ref{thm:fa} and~\ref{thm:miss}.} On a held-out population the flag rate of genuine accounts is \GenuineFlagRate{} ($\abar=\AlphaBar$) and that of inauthentic accounts is $\hat\beta=\BetaBots$. We draw \BoundTrials{} random groups of each size from each population and apply Eq.~\eqref{eq:auth}. For $n=30$ the false-alarm bound is \BoundThirty{} with the largest observed homogeneity $h_0=\HZero$ and \BoundThirtyWorst{} in the worst case $h_0=1$; the observed rate is \EmpFAThirty. The miss bound is \MissBoundThirty{} and the observed rate \EmpMissThirty{} (Fig.~\ref{fig:bounds}, Table~\ref{tab:bounds}).
+
+\begin{table}[!t]
+\caption{Theorems~\ref{thm:fa} and~\ref{thm:miss} against simulation}
+\label{tab:bounds}
+\centering\footnotesize
+\coltable{tab_bounds}
+\end{table}
+
+\emph{Lemmas and propositions.} The identity of Lemma~\ref{lem:cos} holds to \CosIdentityErr{} in floating point. Lemma~\ref{lem:grid} has \DualGridViolations{} violations in \DualGridPairs{} random post pairs. For Proposition~\ref{prop:band}, perturbing \BandTrials{} random score pairs by less than $b$ produced \BandFlipsInside{} forbidden label changes, while perturbations up to $3b$ produced \BandFlipsOutside, so the band width is what provides the protection. For Proposition~\ref{prop:attn} the largest change in the content logit under random permutation is \PermInvDev{} and under added padding \PadInvDev. For Proposition~\ref{prop:fusion}, $\eta L_{\mathrm{emp}}=\FusionLr\times\FusionLemp=\FusionEtaL$, which \FusionStepText{} the step-size condition $\eta L_{\mathrm{emp}}\le1$, and the smallest Hessian eigenvalue at the solution is \FusionHessMin.
+
+\subsection{Engines}
+\begin{table}[!t]
+\caption{Engines on held-out test data}
+\label{tab:engines}
+\centering\footnotesize
+\coltable{tab_engines}
+\end{table}
+
+Table~\ref{tab:engines} and Fig.~\ref{fig:roc} report each engine on its test set, with the threshold calibrated at $\alpha=0.025$. The profile autoencoder reaches ROC-AUC \AuthAucNN{} against \AuthAucBase{} for the Isolation Forest, and the rhythm LSTM autoencoder \TempAucNN{} against \TempAucBase. On the unseen topic \ContTestTopic, the attention network reaches ROC-AUC \ContAucNN{} and accuracy \ContAccNN, against \ContAucBase{} and \ContAccBase{} for the mean cosine. Fig.~\ref{fig:training} shows the training curves (\AuthEpochs{} epochs for the profile autoencoder and \TempEpochs{} for the LSTM autoencoder), and Fig.~\ref{fig:recon} the scores of genuine and inauthentic accounts relative to the calibrated threshold.
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=\columnwidth]{\figdir/fig_recon.pdf}
+\caption{Anomaly scores divided by the conformal threshold for held-out genuine accounts and for inauthentic accounts. Scores above 1 are flagged.}
+\label{fig:recon}
+\end{figure}
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=\columnwidth]{\figdir/fig_content_strength.pdf}
+\caption{Content engine against paraphrase strength of the campaign text.}
+\label{fig:content}
+\end{figure}
+
+Fig.~\ref{fig:content} reports, by paraphrase strength, the share of campaign clusters on the unseen topic that the content engine labels templated; the false-positive rate on organic clusters of the same topic (Table~\ref{tab:engines}) is needed to read it. Absolute similarity levels differ between topics, which is why the fusion neuron receives the content evidence as $\zc$, measured against random groups of the same topic, rather than as a raw cosine.
+
+\subsection{Fusion neuron}
+\begin{figure}[!t]
+\centering
+\includegraphics[width=\columnwidth]{\figdir/fig_fusion.pdf}
+\caption{Fusion neuron: (a) regularised cross-entropy during gradient descent; (b) learned weights of the five inputs.}
+\label{fig:fusion}
+\end{figure}
+
+During gradient descent the regularised loss \FusionMonotoneText, reaching \FusionFinalLoss{} with training accuracy \FusionAcc{} (Fig.~\ref{fig:fusion}). The learned weights are $w_{\mathrm{sync}}=\WSync$, $w_{\mathrm{content}}=\WContent$, $w_{\mathrm{tight}}=\WTight$, $w_{\mathrm{net}}=\WNet$, $w_{\kappa}=\WCoh$ and $b_0=\FusionBias$, so the relative influence of each kind of evidence can be read directly from the model.
+
+\subsection{End-to-end results}
+\begin{table}[!t]
+\caption{End-to-end results (\NGroups{} groups, \NDatasets{} datasets)}
+\label{tab:system}
+\centering\footnotesize
+\coltable{tab_system}
+\end{table}
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=\columnwidth]{\figdir/fig_confusion.pdf}
+\caption{Confusion matrix of true group type against ECHO verdict.}
+\label{fig:confusion}
+\end{figure}
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=\columnwidth]{\figdir/fig_decision_map.pdf}
+\caption{Every evaluated group on the coordination--authenticity plane. Dashed lines: thresholds $\tc,\ta$; grey bands: review band of half-width $b$.}
+\label{fig:decision}
+\end{figure}
+
+Table~\ref{tab:system} summarises the end-to-end evaluation, with 95\% bootstrap intervals over datasets. ECHO assigns the expected label at rate \SysAcc{} [\SysAccLo, \SysAccHi], with CIB precision \CibPrec, recall \CibRec{} [\CibRecLo, \CibRecHi] and macro-F1 \MacroFone. Genuine movements are labelled CIB at rate \GrassFalseCib{} and labelled correctly at rate \GrassCorrect; random organic groups are flagged at rate \OrgFalseAlarm, and \ReviewRate{} of groups are sent to review. Fig.~\ref{fig:confusion} gives the confusion matrix and Fig.~\ref{fig:decision} the position of every group on the decision plane. Agreement between the graph clusters and the planted scenarios is \ARI{} (adjusted Rand index) and \NMI{} (normalised mutual information).
+
+\begin{table}[!t]
+\caption{Results by scenario (rates over datasets)}
+\label{tab:scenarios}
+\centering\footnotesize
+\coltable{tab_scenarios}
+\end{table}
+
+\begin{table*}[!t]
+\caption{Ablation: each row removes one component (rates over the same evaluation groups)}
+\label{tab:ablation}
+\centering\footnotesize
+\widetable{tab_ablation}
+\end{table*}
+
+\begin{figure*}[!t]
+\centering
+\includegraphics[width=0.72\textwidth]{\figdir/fig_ablation.pdf}
+\caption{Ablation: CIB recall, share of grassroots movements labelled correctly, and overall accuracy when one component is removed.}
+\label{fig:ablation}
+\end{figure*}
+
+\begin{figure*}[!t]
+\centering
+\includegraphics[width=\textwidth]{\figdir/fig_robustness.pdf}
+\caption{Robustness sweeps. (a)--(d) vary one property of a paraphrased campaign; (e) varies the share of newly created accounts in a genuine movement.}
+\label{fig:robust}
+\end{figure*}
+
+Table~\ref{tab:scenarios} breaks the results down by scenario. Campaigns of new fake accounts are labelled CIB at rate \DetEasy, paraphrased campaigns at rate \DetPara{} and bought-account campaigns at rate \DetAged. Paid real people are found by the graph at rate \FoundPaid{} and labelled CIB at rate \DetPaid; we discuss this case in Section~\ref{sec:limits}.
+
+\subsection{Ablation}
+
+
+Table~\ref{tab:ablation} and Fig.~\ref{fig:ablation} remove one component at a time and rescore the same groups. Without the temporal engine CIB recall becomes \AblNoTempCibRec{} (full system: \CibRec); without the content engine the share of movements labelled correctly becomes \AblNoContGrass{} (full system: \GrassCorrect); without the profile autoencoder CIB recall becomes \AblNoAuthCibRec.
+
+\subsection{Robustness}
+\begin{table}[!t]
+\caption{Robustness sweeps (rate labelled CIB; last row: false-alarm rate on the movement)}
+\label{tab:robust}
+\centering\footnotesize
+\coltable{tab_robustness}
+\end{table}
+
+Fig.~\ref{fig:robust} and Table~\ref{tab:robust} vary one property of a paraphrased campaign at a time (\RobustReps{} runs per point): timing jitter, paraphrase strength, share of bought aged accounts, and share of real accounts recruited into the campaign, and, for the grassroots movement, the share of newly created accounts. The largest tested jitter at which campaigns are still labelled CIB in at least 75\% of runs is \JitterBreak\,s; at full paraphrase strength the rate is \DetStrengthOne, with only bought accounts \DetAgedOne, and with half real seed accounts \DetSeedHalf. Movements with up to 70\% new accounts are labelled CIB at most at rate \GrassFprMaxNew.
+
+\subsection{Running time}
+\begin{figure}[!t]
+\centering
+\includegraphics[width=0.9\columnwidth]{\figdir/fig_runtime.pdf}
+\caption{End-to-end running time against the number of posts in the window (log--log, with fitted power law).}
+\label{fig:runtime}
+\end{figure}
+
+The pipeline time grows as posts$^{\RuntimeSlope}$ over the sizes tested (Fig.~\ref{fig:runtime}); the largest window (\PostsLargest{} posts, \AccountsLargest{} accounts) takes \RuntimeLargest\,s on a single CPU. Lemma~\ref{lem:cos} keeps the content baseline linear in the number of posts.
+
+\FloatBarrier
+% =====================================================================================
+\section{Limitations and Ethics}\label{sec:limits}
+% =====================================================================================
+\emph{Synthetic data.} All results use generated data with exact labels. Real operations are more varied, and benchmark results on social media are known to overstate real-world accuracy~\cite{hays2023simplistic}; the system numbers should be read as an upper bound until ECHO is evaluated on platform-released operations with same-topic controls~\cite{seckin2025labeled}. The theorems, in contrast, do not depend on the generator, only on their stated assumptions.
+
+\emph{Paid real people.} Humans paid to post a script use their own accounts, their own words and minutes of jitter. Corollary~\ref{cor:critical} shows that their timing signal ($J_\infty=\SyncTheoryPaid$ at $\sigma=240$\,s) is still above the independent-account bound \SyncOrganicHi, because $\sigma<\sigma^\ast=\SyncSigmaStar$\,s. The limiting step is whether the candidate graph proposes the group at all (found at rate \FoundPaid{} in our runs), since its edges need two shared signals and co-timing within 60\,s. Detecting such groups requires a different group-proposal step, for example longer co-timing windows or follower-graph communities.
+
+\emph{Selection of candidate groups.} Theorem~\ref{thm:perm} applies to a group fixed in advance. Clusters found by the graph are selected partly because their members post together, so their p-values overstate the evidence. ECHO therefore uses the statistics as features of a trained fusion neuron and relies on the review band and on human analysts, not on p-values alone.
+
+\emph{Modelling assumptions.} Theorems~\ref{thm:fa} and~\ref{thm:miss} assume independent account flags; accounts bought from one seller may be correlated, which weakens the bounds. Theorem~\ref{thm:conformal} assumes that deployed accounts are exchangeable with the calibration accounts; a new platform or population needs recalibration. The thresholds $\tc=\ta=0.5$ were fixed in advance and not tuned on the evaluation data.
+
+\emph{Text encoder.} The multilingual MiniLM encoder~\cite{reimers2019sbert} is used when available; the offline hashing fallback captures shared words but not paraphrase, which mainly affects the content engine.
+
+\emph{Ethics.} A CIB label can harm real people. ECHO separates coordination from authenticity so that movements are not treated as campaigns, defers uncertain cases to humans, attaches evidence posts and statistics to every verdict, and uses only synthetic data in this study.
+
+% =====================================================================================
+\section{Conclusion}
+% =====================================================================================
+ECHO treats ``acting together'' and ``being fake'' as separate questions and answers each with a calibrated model. The analysis gives closed-form expectations for timing coordination, valid tests against same-topic baselines, and error bounds that shrink exponentially with group size, and every result is checked numerically by a script that also produces all figures and tables. Future work will evaluate ECHO on platform-released operations with control accounts and replace the candidate graph with a proposal step that can find slow, human-paced campaigns.
+
+\ifieee\bibliographystyle{IEEEtran}\else\bibliographystyle{ieeetr}\fi
+\bibliography{references}
+
+\end{document}
