@@ -1,0 +1,14 @@
+{
+  "source": "synthetic",
+  "mode": "neural",
+  "lstm_autoencoder": {
+    "roc_auc": 0.9815190526012525,
+    "flag_rate_genuine": 0.02359550561797753,
+    "flag_rate_bots": 0.9136302294197031
+  },
+  "gap_stats_iforest": {
+    "roc_auc": 0.9968657599053814,
+    "flag_rate_genuine": 0.029213483146067417,
+    "flag_rate_bots": 0.9932523616734144
+  }
+}
