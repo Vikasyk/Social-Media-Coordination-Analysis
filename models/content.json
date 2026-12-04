@@ -1,0 +1,7 @@
+{
+  "val_accuracy": 1.0,
+  "epochs": 30,
+  "d": 384,
+  "encoder": "paraphrase-multilingual-MiniLM-L12-v2",
+  "max_posts": 64
+}
