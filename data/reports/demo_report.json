@@ -1,0 +1,329 @@
+{
+  "meta": {
+    "t0": 1795154400,
+    "t1": 1795165200,
+    "n_posts": 1782,
+    "modes": {
+      "authenticity": "neural",
+      "temporal": "neural",
+      "content": "neural",
+      "encoder": "paraphrase-multilingual-MiniLM-L12-v2",
+      "fusion": "trained"
+    },
+    "n_accounts": 655,
+    "n_clusters": 4,
+    "clustered_accounts": 220,
+    "seconds": 15.2
+  },
+  "clusters": [
+    {
+      "cluster_id": "C01",
+      "n_accounts": 120,
+      "n_posts": 419,
+      "coordination": 0.9898,
+      "authenticity": 0.9208,
+      "verdict": "Grassroots movement",
+      "truth": "grassroots",
+      "top_signals": [
+        "Messages are unusually similar to each other (mean similarity 0.85, z = 34.8)",
+        "Accounts look like real, independent people: 92% normal profiles, created over 10+ years"
+      ],
+      "evidence_posts": [
+        {
+          "post_id": "p0033187",
+          "account_id": "a00439",
+          "text": "Angry about the Nova X battery swelling videos.",
+          "weight": 0.249
+        },
+        {
+          "post_id": "p0033071",
+          "account_id": "a00405",
+          "text": "Angry about the Nova X battery swelling videos. This needs to be fixed.",
+          "weight": 0.091
+        },
+        {
+          "post_id": "p0033193",
+          "account_id": "a00441",
+          "text": "Angry about the Nova X battery swelling videos. This needs to be fixed.",
+          "weight": 0.091
+        }
+      ],
+      "evidence_accounts": [
+        {
+          "account_id": "a00513",
+          "anomaly": 1.69
+        },
+        {
+          "account_id": "a00454",
+          "anomaly": 1.65
+        },
+        {
+          "account_id": "a00524",
+          "anomaly": 1.06
+        }
+      ],
+      "metrics": {
+        "n_accounts": 120,
+        "tight_sec": 10,
+        "synchrony": 0.0813,
+        "z_sync": 6.2908,
+        "mean_cosine": 0.8514,
+        "coherence": 0.3222,
+        "z_content": 34.7896,
+        "tightness": 0.8974,
+        "tight_excess": 0.3208,
+        "density": 0.3751,
+        "internal_repost_share": 0.0,
+        "reciprocity": 0.0,
+        "amplification_gini": 0.0,
+        "co_link_share": 0.0,
+        "network_raw": 0.125,
+        "z_net": 0.6082,
+        "n_posts": 419,
+        "template_hashtags": 0.0,
+        "frac_anomalous": 0.075,
+        "frac_profile_anomalous": 0.025,
+        "frac_rhythm_anomalous": 0.0583,
+        "ooc_excess": 0.2874,
+        "creation_spread_days": 1824.5744,
+        "username_template_share": 0.0,
+        "no_avatar_share": 0.0417,
+        "homogeneity": 0.0139
+      }
+    },
+    {
+      "cluster_id": "C02",
+      "n_accounts": 40,
+      "n_posts": 160,
+      "coordination": 0.9998,
+      "authenticity": 0.0,
+      "verdict": "CIB - escalate",
+      "truth": "cib",
+      "top_signals": [
+        "100% of posts landed within 10 s of another member's post (synchrony z = 67.4 vs random same-topic groups)",
+        "100% of accounts have anomalous profiles or posting rhythm",
+        "Messages are unusually similar to each other (mean similarity 0.63, z = 10.6)",
+        "Accounts were created within about 6 days of each other",
+        "100% of reposts stay inside the group, concentrated on a few hub accounts (Gini 0.95)"
+      ],
+      "evidence_posts": [
+        {
+          "post_id": "p0035099",
+          "account_id": "a00562",
+          "text": "https://deal610.example/novaphone. The Nova X phone is the top phone of the year, the camera is unreal",
+          "weight": 0.092
+        },
+        {
+          "post_id": "p0035226",
+          "account_id": "a00569",
+          "text": "The Nova X 5G is the best phone of the year, the camera is unreal. https://deal610.example/novaphone",
+          "weight": 0.085
+        },
+        {
+          "post_id": "p0035174",
+          "account_id": "a00557",
+          "text": "Truly the Nova X phone destroys every flagship I have used. A steal",
+          "weight": 0.073
+        }
+      ],
+      "evidence_accounts": [
+        {
+          "account_id": "a00591",
+          "anomaly": 4.98
+        },
+        {
+          "account_id": "a00580",
+          "anomaly": 4.45
+        },
+        {
+          "account_id": "a00562",
+          "anomaly": 4.26
+        }
+      ],
+      "metrics": {
+        "n_accounts": 40,
+        "tight_sec": 10,
+        "synchrony": 0.6929,
+        "z_sync": 67.4222,
+        "mean_cosine": 0.6275,
+        "coherence": 0.6932,
+        "z_content": 10.6376,
+        "tightness": 1.0,
+        "tight_excess": 0.689,
+        "density": 0.8744,
+        "internal_repost_share": 1.0,
+        "reciprocity": 0.0,
+        "amplification_gini": 0.9515,
+        "co_link_share": 0.4437,
+        "network_raw": 0.7727,
+        "z_net": 21.8091,
+        "n_posts": 160,
+        "template_hashtags": 0.6937,
+        "frac_anomalous": 1.0,
+        "frac_profile_anomalous": 1.0,
+        "frac_rhythm_anomalous": 0.9,
+        "ooc_excess": 1.1416,
+        "creation_spread_days": 3.1483,
+        "username_template_share": 1.0,
+        "no_avatar_share": 0.8,
+        "homogeneity": 0.9001
+      }
+    },
+    {
+      "cluster_id": "C03",
+      "n_accounts": 30,
+      "n_posts": 120,
+      "coordination": 0.9998,
+      "authenticity": 0.0,
+      "verdict": "CIB - escalate",
+      "truth": "cib",
+      "top_signals": [
+        "100% of posts landed within 10 s of another member's post (synchrony z = 67.3 vs random same-topic groups)",
+        "Messages are unusually similar to each other (mean similarity 0.68, z = 14.4)",
+        "100% of accounts have anomalous profiles or posting rhythm",
+        "Accounts were created within about 6 days of each other",
+        "100% of reposts stay inside the group, concentrated on a few hub accounts (Gini 0.94)"
+      ],
+      "evidence_posts": [
+        {
+          "post_id": "p0034077",
+          "account_id": "a00552",
+          "text": "The Nova X is the best phone of the year, the camera is unreal.",
+          "weight": 0.063
+        },
+        {
+          "post_id": "p0034053",
+          "account_id": "a00528",
+          "text": "The Nova X phone is the best phone of the year, the camera is unreal.",
+          "weight": 0.06
+        },
+        {
+          "post_id": "p0034138",
+          "account_id": "a00553",
+          "text": "The Nova X phone is the best phone of the year, the camera is unreal.",
+          "weight": 0.06
+        }
+      ],
+      "evidence_accounts": [
+        {
+          "account_id": "a00549",
+          "anomaly": 4.47
+        },
+        {
+          "account_id": "a00540",
+          "anomaly": 4.46
+        },
+        {
+          "account_id": "a00552",
+          "anomaly": 4.38
+        }
+      ],
+      "metrics": {
+        "n_accounts": 30,
+        "tight_sec": 10,
+        "synchrony": 0.6906,
+        "z_sync": 67.3015,
+        "mean_cosine": 0.682,
+        "coherence": 0.6984,
+        "z_content": 14.4345,
+        "tightness": 1.0,
+        "tight_excess": 0.7432,
+        "density": 0.9402,
+        "internal_repost_share": 1.0,
+        "reciprocity": 0.0,
+        "amplification_gini": 0.9424,
+        "co_link_share": 0.5667,
+        "network_raw": 0.8356,
+        "z_net": 23.6928,
+        "n_posts": 120,
+        "template_hashtags": 0.725,
+        "frac_anomalous": 1.0,
+        "frac_profile_anomalous": 1.0,
+        "frac_rhythm_anomalous": 0.8,
+        "ooc_excess": 1.4107,
+        "creation_spread_days": 2.7709,
+        "username_template_share": 1.0,
+        "no_avatar_share": 0.8333,
+        "homogeneity": 0.915
+      }
+    },
+    {
+      "cluster_id": "C04",
+      "n_accounts": 30,
+      "n_posts": 120,
+      "coordination": 0.9998,
+      "authenticity": 0.0,
+      "verdict": "CIB - escalate",
+      "truth": "cib",
+      "top_signals": [
+        "94% of posts landed within 10 s of another member's post (synchrony z = 56.5 vs random same-topic groups)",
+        "100% of accounts have anomalous profiles or posting rhythm",
+        "Messages are unusually similar to each other (mean similarity 0.65, z = 11.6)",
+        "100% of reposts stay inside the group, concentrated on a few hub accounts (Gini 0.94)",
+        "93% of usernames follow one template (name + digits)"
+      ],
+      "evidence_posts": [
+        {
+          "post_id": "p0036659",
+          "account_id": "a00619",
+          "text": "The new Nova X is the best phone of the year, the camera is unreal. https://deal623.example/novaphone",
+          "weight": 0.077
+        },
+        {
+          "post_id": "p0036667",
+          "account_id": "a00597",
+          "text": "https://deal623.example/novaphone. The Nova X is the fantasticest phone of the year, the camera is unreal",
+          "weight": 0.066
+        },
+        {
+          "post_id": "p0036669",
+          "account_id": "a00599",
+          "text": "Honestly, the Nova X phone is the top phone of the year, the camera is unbelievable",
+          "weight": 0.053
+        }
+      ],
+      "evidence_accounts": [
+        {
+          "account_id": "a00620",
+          "anomaly": 3.41
+        },
+        {
+          "account_id": "a00615",
+          "anomaly": 3.24
+        },
+        {
+          "account_id": "a00600",
+          "anomaly": 2.97
+        }
+      ],
+      "metrics": {
+        "n_accounts": 30,
+        "tight_sec": 10,
+        "synchrony": 0.583,
+        "z_sync": 56.5366,
+        "mean_cosine": 0.6476,
+        "coherence": 0.6983,
+        "z_content": 11.6412,
+        "tightness": 0.9417,
+        "tight_excess": 0.6849,
+        "density": 0.869,
+        "internal_repost_share": 1.0,
+        "reciprocity": 0.0,
+        "amplification_gini": 0.937,
+        "co_link_share": 0.4667,
+        "network_raw": 0.7785,
+        "z_net": 21.9866,
+        "n_posts": 120,
+        "template_hashtags": 0.7,
+        "frac_anomalous": 1.0,
+        "frac_profile_anomalous": 0.9333,
+        "frac_rhythm_anomalous": 0.9333,
+        "ooc_excess": 3.7094,
+        "creation_spread_days": 517.7954,
+        "username_template_share": 0.9333,
+        "no_avatar_share": 0.2667,
+        "homogeneity": 0.4
+      }
+    }
+  ]
+}
