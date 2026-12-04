@@ -1,0 +1,7 @@
+{
+  "encoder": "paraphrase-multilingual-MiniLM-L12-v2",
+  "mode": "neural",
+  "held_out_topic": "#quickcart",
+  "baseline_mean_cosine_accuracy": 0.505,
+  "attention_model_accuracy": 1.0
+}
