@@ -1,0 +1,7 @@
+configuration,CIB recall,grassroots flagged as CIB,grassroots labelled grassroots,random organic flagged,review rate
+full,1.0,0.0,1.0,0.0,0.005
+no_temporal,1.0,0.0,1.0,0.0,0.0
+no_content,1.0,0.0,0.0,0.0,0.011
+no_authenticity,1.0,0.0,1.0,0.0,0.005
+no_network,1.0,0.0,1.0,0.0,0.0
+no_homogeneity,1.0,0.0,1.0,0.0,0.005
