@@ -1,0 +1,1836 @@
+{
+ "synchrony_theory": {
+  "sigma": [
+   1.0,
+   2.0,
+   5.0,
+   10.0,
+   20.0,
+   40.0,
+   60.0,
+   90.0,
+   120.0,
+   180.0,
+   240.0,
+   360.0,
+   480.0
+  ],
+  "theory": [
+   0.9752353947824203,
+   0.9510765742274158,
+   0.8820204098592376,
+   0.7771846514743017,
+   0.599198532098595,
+   0.3590109134633435,
+   0.2403282062230891,
+   0.15667330117041847,
+   0.11529248682801267,
+   0.0750354967766787,
+   0.05550368265561801,
+   0.03645234767630222,
+   0.027123997692999842
+  ],
+  "sim_W4": [
+   [
+    0.9801141247153282,
+    0.010793529785535404
+   ],
+   [
+    0.935347318649292,
+    0.014015531919450255
+   ],
+   [
+    0.9063208103179932,
+    0.019479342170271478
+   ],
+   [
+    0.7782653197646141,
+    0.008607533171055622
+   ],
+   [
+    0.6055643409490585,
+    0.006086584702733311
+   ],
+   [
+    0.3661651462316513,
+    0.006329690496299344
+   ],
+   [
+    0.2535977605730295,
+    0.005122043483610392
+   ],
+   [
+    0.1663322150707245,
+    0.003680713602797308
+   ],
+   [
+    0.12764680571854115,
+    0.0022418241634224365
+   ],
+   [
+    0.0831347955390811,
+    0.0018125273920733367
+   ],
+   [
+    0.0582067109644413,
+    0.0014636102484715046
+   ],
+   [
+    0.03978739073500037,
+    0.0008014374043118129
+   ],
+   [
+    0.029632563469931483,
+    0.0006888703074404192
+   ]
+  ],
+  "sim_W30": [
+   [
+    0.9706201354662577,
+    0.004413212461025819
+   ],
+   [
+    0.9465528329213461,
+    0.003654815669825375
+   ],
+   [
+    0.8754749298095703,
+    0.006040976547886656
+   ],
+   [
+    0.7825318972269694,
+    0.007653657681016139
+   ],
+   [
+    0.601368268330892,
+    0.0025800657303233126
+   ],
+   [
+    0.351135512193044,
+    0.0034066436727448746
+   ],
+   [
+    0.2405265768369039,
+    0.0005920481569323837
+   ],
+   [
+    0.1627410650253296,
+    0.0015989091783402535
+   ],
+   [
+    0.11454284191131592,
+    0.0014086584992591866
+   ],
+   [
+    0.0754851574699084,
+    0.0001292715585009391
+   ],
+   [
+    0.05465691660841306,
+    0.0009657152700964147
+   ],
+   [
+    0.03623731310168902,
+    0.0004942930950861685
+   ],
+   [
+    0.026901619508862495,
+    0.0004854613745430714
+   ]
+  ],
+  "null": [
+   0.009510490112006664,
+   0.00773893017321825,
+   0.008764570578932762,
+   0.009114221669733524,
+   0.01107226125895977,
+   0.009580421261489391,
+   0.009510490112006664,
+   0.009510490112006664,
+   0.009277387522161007,
+   0.009300701320171356,
+   0.009114221669733524,
+   0.01109557319432497,
+   0.009720281697809696,
+   0.011328672990202904,
+   0.009650352410972118,
+   0.009254081174731255,
+   0.008508158847689629,
+   0.009557110257446766,
+   0.008181821554899216,
+   0.010442893020808697,
+   0.009300701320171356,
+   0.010186484083533287,
+   0.0066899764351546764,
+   0.009044290520250797,
+   0.008881119079887867,
+   0.010559441521763802,
+   0.010069929994642735,
+   0.008904427289962769,
+   0.008531469851732254,
+   0.01009323913604021,
+   0.008904430083930492,
+   0.008065267466008663,
+   0.008834498934447765,
+   0.009976690635085106,
+   0.007505827583372593,
+   0.00808857660740614,
+   0.008461538702249527,
+   0.010000001639127731,
+   0.009347321465611458,
+   0.009976690635085106,
+   0.007715616375207901,
+   0.008624710142612457,
+   0.009603730402886868,
+   0.008414918556809425,
+   0.01107226125895977,
+   0.00897435937076807,
+   0.009510490112006664,
+   0.008951050229370594,
+   0.007855478674173355,
+   0.011305363848805428
+  ]
+ },
+ "engines": [
+  {
+   "engine": "Authenticity",
+   "mode": "baseline",
+   "auc": 0.9214466666666666,
+   "ap": 0.9261387054072043,
+   "calib": [
+    {
+     "alpha": 0.01,
+     "fpr": 0.005333333333333333,
+     "tpr": 0.4875
+    },
+    {
+     "alpha": 0.025,
+     "fpr": 0.029333333333333333,
+     "tpr": 0.55
+    },
+    {
+     "alpha": 0.05,
+     "fpr": 0.096,
+     "tpr": 0.6425
+    },
+    {
+     "alpha": 0.1,
+     "fpr": 0.128,
+     "tpr": 0.7275
+    },
+    {
+     "alpha": 0.2,
+     "fpr": 0.232,
+     "tpr": 0.8975
+    }
+   ],
+   "tau": 1.0112895479122272,
+   "fpr": 0.029333333333333333,
+   "tpr": 0.55
+  },
+  {
+   "engine": "Temporal",
+   "mode": "baseline",
+   "auc": 0.9940437720329025,
+   "ap": 0.9904633364529559,
+   "calib": [
+    {
+     "alpha": 0.01,
+     "fpr": 0.010810810810810811,
+     "tpr": 0.8641304347826086
+    },
+    {
+     "alpha": 0.025,
+     "fpr": 0.021621621621621623,
+     "tpr": 0.9918478260869565
+    },
+    {
+     "alpha": 0.05,
+     "fpr": 0.05675675675675676,
+     "tpr": 0.9972826086956522
+    },
+    {
+     "alpha": 0.1,
+     "fpr": 0.15405405405405406,
+     "tpr": 1.0
+    },
+    {
+     "alpha": 0.2,
+     "fpr": 0.23783783783783785,
+     "tpr": 1.0
+    }
+   ],
+   "tau": 1.0052440166473389,
+   "fpr": 0.021621621621621623,
+   "tpr": 0.9918478260869565
+  },
+  {
+   "engine": "Content",
+   "mode": "baseline",
+   "auc": 0.6343749999999999,
+   "ap": 0.5506738407772208,
+   "acc": 0.5,
+   "fpr": 1.0,
+   "tpr": 1.0
+  }
+ ],
+ "training_history": {
+  "auth": [],
+  "temp": [],
+  "content": []
+ },
+ "calibration_resplit": {
+  "Authenticity-baseline": {
+   "alpha": [
+    0.01,
+    0.025,
+    0.05,
+    0.1,
+    0.2
+   ],
+   "fpr": [
+    0.007333333333333333,
+    0.022266666666666664,
+    0.04853333333333333,
+    0.0944,
+    0.19760000000000003
+   ],
+   "ci": [
+    0.0034645152298377587,
+    0.005799892841921975,
+    0.008119017258538402,
+    0.00885761952470552,
+    0.012483420385989302
+   ]
+  },
+  "Temporal-baseline": {
+   "alpha": [
+    0.01,
+    0.025,
+    0.05,
+    0.1,
+    0.2
+   ],
+   "fpr": [
+    0.008783783783783784,
+    0.02527027027027028,
+    0.052567567567567565,
+    0.1027027027027027,
+    0.20121621621621627
+   ],
+   "ci": [
+    0.0028248803280469612,
+    0.0066509566418131395,
+    0.008740339883036628,
+    0.010312737236353054,
+    0.013693667205996192
+   ]
+  }
+ },
+ "content_strength": {
+  "baseline": [
+   1.0,
+   1.0,
+   1.0,
+   1.0
+  ]
+ },
+ "fusion": {
+  "w": [
+   2.845063147588851,
+   2.763762444404376,
+   1.4644461566809144,
+   1.3398487098015692,
+   -0.016131147020715865
+  ],
+  "b": -5.143622044111209,
+  "L_emp": 1.3685844291469722,
+  "lr": 0.3,
+  "hessian_min_eig": 0.0008566320980771821,
+  "n": 31
+ },
+ "permutation": {
+  "clusters": [
+   [
+    "C01",
+    "Grassroots",
+    "120",
+    "0.081",
+    "6.3",
+    "0.0033"
+   ],
+   [
+    "C02",
+    "Campaign (CIB)",
+    "40",
+    "0.693",
+    "67.5",
+    "0.0033"
+   ],
+   [
+    "C03",
+    "Campaign (CIB)",
+    "30",
+    "0.691",
+    "67.2",
+    "0.0033"
+   ],
+   [
+    "C04",
+    "Campaign (CIB)",
+    "30",
+    "0.583",
+    "56.4",
+    "0.0033"
+   ]
+  ],
+  "typeI_05": 0.05333333333333334
+ },
+ "system": {
+  "groups": [
+   {
+    "seed": 3000,
+    "truth": "grassroots",
+    "C": 0.9949038354726498,
+    "A": 0.96,
+    "verdict": "Grassroots movement",
+    "n": 65,
+    "correct": true
+   },
+   {
+    "seed": 3000,
+    "truth": "grassroots",
+    "C": 0.9944139887199835,
+    "A": 0.96,
+    "verdict": "Grassroots movement",
+    "n": 55,
+    "correct": true
+   },
+   {
+    "seed": 3000,
+    "truth": "cib",
+    "C": 0.9999424626919284,
+    "A": 0.0,
+    "verdict": "CIB - escalate",
+    "n": 40,
+    "correct": true
+   },
+   {
+    "seed": 3000,
+    "truth": "cib",
+    "C": 0.9999462844901605,
+    "A": 0.0,
+    "verdict": "CIB - escalate",
+    "n": 30,
+    "correct": true
+   },
+   {
+    "seed": 3000,
+    "truth": "cib",
+    "C": 0.9999435974726673,
+    "A": 0.0,
+    "verdict": "CIB - escalate",
+    "n": 30,
+    "correct": true
+   },
+   {
+    "seed": 3000,
+    "truth": "random_organic",
+    "C": 0.008701411688875173,
+    "A": 0.9916666666666667,
+    "verdict": "Organic activity",
+    "n": 12,
+    "correct": true
+   },
+   {
+    "seed": 3000,
+    "truth": "random_organic",
+    "C": 0.0027695630303869356,
+    "A": 0.9976744186046511,
+    "verdict": "Organic activity",
+    "n": 43,
+    "correct": true
+   },
+   {
+    "seed": 3000,
+    "truth": "random_organic",
+    "C": 0.005100753841403861,
+    "A": 0.9593220338983051,
+    "verdict": "Organic activity",
+    "n": 59,
+    "correct": true
+   },
+   {
+    "seed": 3000,
+    "truth": "random_organic",
+    "C": 0.003838888068303639,
+    "A": 0.9875,
+    "verdict": "Organic activity",
+    "n": 40,
+    "correct": true
+   },
+   {
+    "seed": 3000,
+    "truth": "random_organic",
+    "C": 0.004183679789204814,
+    "A": 0.9775510204081632,
+    "verdict": "Organic activity",
+    "n": 49,
+    "correct": true
+   },
+   {
+    "seed": 3001,
+    "truth": "grassroots",
+    "C": 0.9932087551240925,
+    "A": 0.9233333333333333,
+    "verdict": "Grassroots movement",
+    "n": 120,
+    "correct": true
+   },
+   {
+    "seed": 3001,
+    "truth": "cib",
+    "C": 0.9999432069724675,
+    "A": 0.0,
+    "verdict": "CIB - escalate",
+    "n": 40,
+    "correct": true
+   },
+   {
+    "seed": 3001,
+    "truth": "cib",
+    "C": 0.999947136406702,
+    "A": 0.0,
+    "verdict": "CIB - escalate",
+    "n": 30,
+    "correct": true
+   },
+   {
+    "seed": 3001,
+    "truth": "cib",
+    "C": 0.9999464873564835,
+    "A": 0.0,
+    "verdict": "CIB - escalate",
+    "n": 30,
+    "correct": true
+   },
+   {
+    "seed": 3001,
+    "truth": "random_organic",
+    "C": 0.009999438369068988,
+    "A": 0.9928571428571429,
+    "verdict": "Organic activity",
+    "n": 14,
+    "correct": true
+   },
+   {
+    "seed": 3001,
+    "truth": "random_organic",
+    "C": 0.029272463062656497,
+    "A": 0.9708333333333333,
+    "verdict": "Organic activity",
+    "n": 48,
+    "correct": true
+   },
+   {
+    "seed": 3001,
+    "truth": "random_organic",
+    "C": 0.006045742639374698,
+    "A": 0.992,
+    "verdict": "Organic activity",
+    "n": 25,
+    "correct": true
+   },
+   {
+    "seed": 3001,
+    "truth": "random_organic",
+    "C": 0.006644972639996153,
+    "A": 0.9933333333333333,
+    "verdict": "Organic activity",
+    "n": 30,
+    "correct": true
+   },
+   {
+    "seed": 3001,
+    "truth": "random_organic",
+    "C": 0.006786277180263323,
+    "A": 0.9941176470588236,
+    "verdict": "Organic activity",
+    "n": 34,
+    "correct": true
+   },
+   {
+    "seed": 3002,
+    "truth": "grassroots",
+    "C": 0.9938355650404629,
+    "A": 0.9183333333333333,
+    "verdict": "Grassroots movement",
+    "n": 60,
+    "correct": true
+   },
+   {
+    "seed": 3002,
+    "truth": "grassroots",
+    "C": 0.9913986005825134,
+    "A": 0.96,
+    "verdict": "Grassroots movement",
+    "n": 60,
+    "correct": true
+   },
+   {
+    "seed": 3002,
+    "truth": "cib",
+    "C": 0.9999423169531758,
+    "A": 0.0,
+    "verdict": "CIB - escalate",
+    "n": 40,
+    "correct": true
+   },
+   {
+    "seed": 3002,
+    "truth": "cib",
+    "C": 0.9999473866845817,
+    "A": 0.0,
+    "verdict": "CIB - escalate",
+    "n": 30,
+    "correct": true
+   },
+   {
+    "seed": 3002,
+    "truth": "cib",
+    "C": 0.999944754799248,
+    "A": 0.0,
+    "verdict": "CIB - escalate",
+    "n": 30,
+    "correct": true
+   },
+   {
+    "seed": 3002,
+    "truth": "random_organic",
+    "C": 0.003583267545479068,
+    "A": 0.9672413793103448,
+    "verdict": "Organic activity",
+    "n": 58,
+    "correct": true
+   },
+   {
+    "seed": 3002,
+    "truth": "random_organic",
+    "C": 0.009784301785681158,
+    "A": 0.9971428571428571,
+    "verdict": "Organic activity",
+    "n": 35,
+    "correct": true
+   },
+   {
+    "seed": 3002,
+    "truth": "random_organic",
+    "C": 0.003257617858854119,
+    "A": 0.98,
+    "verdict": "Organic activity",
+    "n": 10,
+    "correct": true
+   },
+   {
+    "seed": 3002,
+    "truth": "random_organic",
+    "C": 0.0021413446710667776,
+    "A": 0.9857142857142858,
+    "verdict": "Organic activity",
+    "n": 14,
+    "correct": true
+   },
+   {
+    "seed": 3002,
+    "truth": "random_organic",
+    "C": 0.00537045097712469,
+    "A": 0.9906976744186047,
+    "verdict": "Organic activity",
+    "n": 43,
+    "correct": true
+   },
+   {
+    "seed": 3003,
+    "truth": "grassroots",
+    "C": 0.9898985762061301,
+    "A": 0.9343283582089553,
+    "verdict": "Grassroots movement",
+    "n": 67,
+    "correct": true
+   },
+   {
+    "seed": 3003,
+    "truth": "grassroots",
+    "C": 0.9977900921588948,
+    "A": 0.7981132075471699,
+    "verdict": "Grassroots movement",
+    "n": 53,
+    "correct": true
+   },
+   {
+    "seed": 3003,
+    "truth": "cib",
+    "C": 0.9999406438570883,
+    "A": 0.0,
+    "verdict": "CIB - escalate",
+    "n": 40,
+    "correct": true
+   },
+   {
+    "seed": 3003,
+    "truth": "cib",
+    "C": 0.9999443241576407,
+    "A": 0.0,
+    "verdict": "CIB - escalate",
+    "n": 30,
+    "correct": true
+   },
+   {
+    "seed": 3003,
+    "truth": "cib",
+    "C": 0.999938614700973,
+    "A": 0.0,
+    "verdict": "CIB - escalate",
+    "n": 30,
+    "correct": true
+   },
+   {
+    "seed": 3003,
+    "truth": "random_organic",
+    "C": 0.005855590559393635,
+    "A": 0.9805970149253731,
+    "verdict": "Organic activity",
+    "n": 67,
+    "correct": true
+   },
+   {
+    "seed": 3003,
+    "truth": "random_organic",
+    "C": 0.0035985818250779057,
+    "A": 1.0,
+    "verdict": "Organic activity",
+    "n": 21,
+    "correct": true
+   },
+   {
+    "seed": 3003,
+    "truth": "random_organic",
+    "C": 0.00360375413191481,
+    "A": 0.9636363636363636,
+    "verdict": "Organic activity",
+    "n": 44,
+    "correct": true
+   },
+   {
+    "seed": 3003,
+    "truth": "random_organic",
+    "C": 0.002657377880649079,
+    "A": 0.9694915254237289,
+    "verdict": "Organic activity",
+    "n": 59,
+    "correct": true
+   },
+   {
+    "seed": 3003,
+    "truth": "random_organic",
+    "C": 0.004487043398423295,
+    "A": 0.9333333333333332,
+    "verdict": "Organic activity",
+    "n": 21,
+    "correct": true
+   },
+   {
+    "seed": 3010,
+    "truth": "grassroots",
+    "C": 0.9952770897683144,
+    "A": 0.9147058823529413,
+    "verdict": "Grassroots movement",
+    "n": 68,
+    "correct": true
+   },
+   {
+    "seed": 3010,
+    "truth": "grassroots",
+    "C": 0.9945212170625178,
+    "A": 0.951923076923077,
+    "verdict": "Grassroots movement",
+    "n": 52,
+    "correct": true
+   },
+   {
+    "seed": 3010,
+    "truth": "cib",
+    "C": 0.999942081478969,
+    "A": 0.0,
+    "verdict": "CIB - escalate",
+    "n": 40,
+    "correct": true
+   },
+   {
+    "seed": 3010,
+    "truth": "cib",
+    "C": 0.9999455199688391,
+    "A": 0.0,
+    "verdict": "CIB - escalate",
+    "n": 30,
+    "correct": true
+   },
+   {
+    "seed": 3010,
+    "truth": "cib",
+    "C": 0.9999406616741843,
+    "A": 0.0,
+    "verdict": "CIB - escalate",
+    "n": 30,
+    "correct": true
+   },
+   {
+    "seed": 3010,
+    "truth": "random_organic",
+    "C": 0.0036368383160479568,
+    "A": 0.9948717948717949,
+    "verdict": "Organic activity",
+    "n": 39,
+    "correct": true
+   },
+   {
+    "seed": 3010,
+    "truth": "random_organic",
+    "C": 0.007150716918938308,
+    "A": 1.0,
+    "verdict": "Organic activity",
+    "n": 12,
+    "correct": true
+   },
+   {
+    "seed": 3010,
+    "truth": "random_organic",
+    "C": 0.002182044563899425,
+    "A": 0.9953125,
+    "verdict": "Organic activity",
+    "n": 64,
+    "correct": true
+   },
+   {
+    "seed": 3010,
+    "truth": "random_organic",
+    "C": 0.0034425081299509592,
+    "A": 0.9967741935483871,
+    "verdict": "Organic activity",
+    "n": 31,
+    "correct": true
+   },
+   {
+    "seed": 3010,
+    "truth": "random_organic",
+    "C": 0.002977612741777402,
+    "A": 0.99375,
+    "verdict": "Organic activity",
+    "n": 48,
+    "correct": true
+   },
+   {
+    "seed": 3011,
+    "truth": "grassroots",
+    "C": 0.9889454151390973,
+    "A": 0.9133333333333333,
+    "verdict": "Grassroots movement",
+    "n": 120,
+    "correct": true
+   },
+   {
+    "seed": 3011,
+    "truth": "cib",
+    "C": 0.9999412298773518,
+    "A": 0.0,
+    "verdict": "CIB - escalate",
+    "n": 40,
+    "correct": true
+   },
+   {
+    "seed": 3011,
+    "truth": "cib",
+    "C": 0.9999474293546284,
+    "A": 0.0,
+    "verdict": "CIB - escalate",
+    "n": 30,
+    "correct": true
+   },
+   {
+    "seed": 3011,
+    "truth": "cib",
+    "C": 0.9999467839009832,
+    "A": 0.0,
+    "verdict": "CIB - escalate",
+    "n": 30,
+    "correct": true
+   },
+   {
+    "seed": 3011,
+    "truth": "random_organic",
+    "C": 0.01686379306208913,
+    "A": 0.99,
+    "verdict": "Organic activity",
+    "n": 10,
+    "correct": true
+   },
+   {
+    "seed": 3011,
+    "truth": "random_organic",
+    "C": 0.0027585951666965645,
+    "A": 0.99,
+    "verdict": "Organic activity",
+    "n": 10,
+    "correct": true
+   },
+   {
+    "seed": 3011,
+    "truth": "random_organic",
+    "C": 0.01408935893621793,
+    "A": 0.9511111111111111,
+    "verdict": "Organic activity",
+    "n": 45,
+    "correct": true
+   },
+   {
+    "seed": 3011,
+    "truth": "random_organic",
+    "C": 0.023855165596147865,
+    "A": 0.9932203389830508,
+    "verdict": "Organic activity",
+    "n": 59,
+    "correct": true
+   },
+   {
+    "seed": 3011,
+    "truth": "random_organic",
+    "C": 0.007650656878307008,
+    "A": 0.9652777777777778,
+    "verdict": "Organic activity",
+    "n": 72,
+    "correct": true
+   },
+   {
+    "seed": 3012,
+    "truth": "grassroots",
+    "C": 0.9885087520979672,
+    "A": 0.9616666666666667,
+    "verdict": "Grassroots movement",
+    "n": 120,
+    "correct": true
+   },
+   {
+    "seed": 3012,
+    "truth": "cib",
+    "C": 0.9999406343388693,
+    "A": 0.0,
+    "verdict": "CIB - escalate",
+    "n": 40,
+    "correct": true
+   },
+   {
+    "seed": 3012,
+    "truth": "cib",
+    "C": 0.9999466014570216,
+    "A": 0.0,
+    "verdict": "CIB - escalate",
+    "n": 30,
+    "correct": true
+   },
+   {
+    "seed": 3012,
+    "truth": "cib",
+    "C": 0.9999432418822237,
+    "A": 0.0,
+    "verdict": "CIB - escalate",
+    "n": 30,
+    "correct": true
+   },
+   {
+    "seed": 3012,
+    "truth": "random_organic",
+    "C": 0.0024160406131309227,
+    "A": 0.9952380952380953,
+    "verdict": "Organic activity",
+    "n": 21,
+    "correct": true
+   },
+   {
+    "seed": 3012,
+    "truth": "random_organic",
+    "C": 0.003876992178686962,
+    "A": 0.9500000000000001,
+    "verdict": "Organic activity",
+    "n": 24,
+    "correct": true
+   },
+   {
+    "seed": 3012,
+    "truth": "random_organic",
+    "C": 0.0027744631132580492,
+    "A": 0.9899999999992959,
+    "verdict": "Organic activity",
+    "n": 10,
+    "correct": true
+   },
+   {
+    "seed": 3012,
+    "truth": "random_organic",
+    "C": 0.003154818218693655,
+    "A": 0.995945945945946,
+    "verdict": "Organic activity",
+    "n": 74,
+    "correct": true
+   },
+   {
+    "seed": 3012,
+    "truth": "random_organic",
+    "C": 0.0025977353944224625,
+    "A": 0.987012987012987,
+    "verdict": "Organic activity",
+    "n": 77,
+    "correct": true
+   },
+   {
+    "seed": 3013,
+    "truth": "grassroots",
+    "C": 0.995259201011319,
+    "A": 0.9225806451612903,
+    "verdict": "Grassroots movement",
+    "n": 62,
+    "correct": true
+   },
+   {
+    "seed": 3013,
+    "truth": "grassroots",
+    "C": 0.9973230553272239,
+    "A": 0.956896551724138,
+    "verdict": "Grassroots movement",
+    "n": 58,
+    "correct": true
+   },
+   {
+    "seed": 3013,
+    "truth": "cib",
+    "C": 0.9999414627551367,
+    "A": 0.0,
+    "verdict": "CIB - escalate",
+    "n": 40,
+    "correct": true
+   },
+   {
+    "seed": 3013,
+    "truth": "cib",
+    "C": 0.9999453200635199,
+    "A": 0.0,
+    "verdict": "CIB - escalate",
+    "n": 30,
+    "correct": true
+   },
+   {
+    "seed": 3013,
+    "truth": "cib",
+    "C": 0.999943281186406,
+    "A": 0.0,
+    "verdict": "CIB - escalate",
+    "n": 30,
+    "correct": true
+   },
+   {
+    "seed": 3013,
+    "truth": "random_organic",
+    "C": 0.0065788591315231425,
+    "A": 0.9924528301886792,
+    "verdict": "Organic activity",
+    "n": 53,
+    "correct": true
+   },
+   {
+    "seed": 3013,
+    "truth": "random_organic",
+    "C": 0.004641652368151323,
+    "A": 0.9911764705882353,
+    "verdict": "Organic activity",
+    "n": 34,
+    "correct": true
+   },
+   {
+    "seed": 3013,
+    "truth": "random_organic",
+    "C": 0.004242550756019821,
+    "A": 0.9805970149253731,
+    "verdict": "Organic activity",
+    "n": 67,
+    "correct": true
+   },
+   {
+    "seed": 3013,
+    "truth": "random_organic",
+    "C": 0.006278106167027049,
+    "A": 0.9875,
+    "verdict": "Organic activity",
+    "n": 32,
+    "correct": true
+   },
+   {
+    "seed": 3013,
+    "truth": "random_organic",
+    "C": 0.005161033968011271,
+    "A": 0.9948275862068966,
+    "verdict": "Organic activity",
+    "n": 58,
+    "correct": true
+   }
+  ],
+  "ablation": [
+   {
+    "config": "full",
+    "acc": 1.0,
+    "cib_rec": 1.0,
+    "grass_cib": 0.0,
+    "grass_ok": 1.0,
+    "org_fa": 0.0,
+    "review": 0.0
+   },
+   {
+    "config": "no_temporal",
+    "acc": 0.8961038961038961,
+    "cib_rec": 0.6666666666666666,
+    "grass_cib": 0.0,
+    "grass_ok": 1.0,
+    "org_fa": 0.0,
+    "review": 0.0
+   },
+   {
+    "config": "no_content",
+    "acc": 0.8571428571428571,
+    "cib_rec": 1.0,
+    "grass_cib": 0.0,
+    "grass_ok": 0.15384615384615385,
+    "org_fa": 0.0,
+    "review": 0.03896103896103896
+   },
+   {
+    "config": "no_authenticity",
+    "acc": 1.0,
+    "cib_rec": 1.0,
+    "grass_cib": 0.0,
+    "grass_ok": 1.0,
+    "org_fa": 0.0,
+    "review": 0.0
+   },
+   {
+    "config": "no_network",
+    "acc": 1.0,
+    "cib_rec": 1.0,
+    "grass_cib": 0.0,
+    "grass_ok": 1.0,
+    "org_fa": 0.0,
+    "review": 0.0
+   },
+   {
+    "config": "no_homogeneity",
+    "acc": 1.0,
+    "cib_rec": 1.0,
+    "grass_cib": 0.0,
+    "grass_ok": 1.0,
+    "org_fa": 0.0,
+    "review": 0.0
+   }
+  ],
+  "scenarios": [
+   {
+    "seed": 3000,
+    "kind": "grassroots",
+    "found": true,
+    "cib": false,
+    "grass_ok": true
+   },
+   {
+    "seed": 3000,
+    "kind": "cib_easy",
+    "found": true,
+    "cib": true,
+    "grass_ok": false
+   },
+   {
+    "seed": 3000,
+    "kind": "cib_paraphrased",
+    "found": true,
+    "cib": true,
+    "grass_ok": false
+   },
+   {
+    "seed": 3000,
+    "kind": "cib_aged",
+    "found": true,
+    "cib": true,
+    "grass_ok": false
+   },
+   {
+    "seed": 3000,
+    "kind": "paid_humans",
+    "found": false,
+    "cib": false,
+    "grass_ok": false
+   },
+   {
+    "seed": 3001,
+    "kind": "grassroots",
+    "found": true,
+    "cib": false,
+    "grass_ok": true
+   },
+   {
+    "seed": 3001,
+    "kind": "cib_easy",
+    "found": true,
+    "cib": true,
+    "grass_ok": false
+   },
+   {
+    "seed": 3001,
+    "kind": "cib_paraphrased",
+    "found": true,
+    "cib": true,
+    "grass_ok": false
+   },
+   {
+    "seed": 3001,
+    "kind": "cib_aged",
+    "found": true,
+    "cib": true,
+    "grass_ok": false
+   },
+   {
+    "seed": 3001,
+    "kind": "paid_humans",
+    "found": false,
+    "cib": false,
+    "grass_ok": false
+   },
+   {
+    "seed": 3002,
+    "kind": "grassroots",
+    "found": true,
+    "cib": false,
+    "grass_ok": true
+   },
+   {
+    "seed": 3002,
+    "kind": "cib_easy",
+    "found": true,
+    "cib": true,
+    "grass_ok": false
+   },
+   {
+    "seed": 3002,
+    "kind": "cib_paraphrased",
+    "found": true,
+    "cib": true,
+    "grass_ok": false
+   },
+   {
+    "seed": 3002,
+    "kind": "cib_aged",
+    "found": true,
+    "cib": true,
+    "grass_ok": false
+   },
+   {
+    "seed": 3002,
+    "kind": "paid_humans",
+    "found": false,
+    "cib": false,
+    "grass_ok": false
+   },
+   {
+    "seed": 3003,
+    "kind": "grassroots",
+    "found": true,
+    "cib": false,
+    "grass_ok": true
+   },
+   {
+    "seed": 3003,
+    "kind": "cib_easy",
+    "found": true,
+    "cib": true,
+    "grass_ok": false
+   },
+   {
+    "seed": 3003,
+    "kind": "cib_paraphrased",
+    "found": true,
+    "cib": true,
+    "grass_ok": false
+   },
+   {
+    "seed": 3003,
+    "kind": "cib_aged",
+    "found": true,
+    "cib": true,
+    "grass_ok": false
+   },
+   {
+    "seed": 3003,
+    "kind": "paid_humans",
+    "found": false,
+    "cib": false,
+    "grass_ok": false
+   },
+   {
+    "seed": 3010,
+    "kind": "grassroots",
+    "found": true,
+    "cib": false,
+    "grass_ok": true
+   },
+   {
+    "seed": 3010,
+    "kind": "cib_easy",
+    "found": true,
+    "cib": true,
+    "grass_ok": false
+   },
+   {
+    "seed": 3010,
+    "kind": "cib_paraphrased",
+    "found": true,
+    "cib": true,
+    "grass_ok": false
+   },
+   {
+    "seed": 3010,
+    "kind": "cib_aged",
+    "found": true,
+    "cib": true,
+    "grass_ok": false
+   },
+   {
+    "seed": 3010,
+    "kind": "paid_humans",
+    "found": false,
+    "cib": false,
+    "grass_ok": false
+   },
+   {
+    "seed": 3011,
+    "kind": "grassroots",
+    "found": true,
+    "cib": false,
+    "grass_ok": true
+   },
+   {
+    "seed": 3011,
+    "kind": "cib_easy",
+    "found": true,
+    "cib": true,
+    "grass_ok": false
+   },
+   {
+    "seed": 3011,
+    "kind": "cib_paraphrased",
+    "found": true,
+    "cib": true,
+    "grass_ok": false
+   },
+   {
+    "seed": 3011,
+    "kind": "cib_aged",
+    "found": true,
+    "cib": true,
+    "grass_ok": false
+   },
+   {
+    "seed": 3011,
+    "kind": "paid_humans",
+    "found": false,
+    "cib": false,
+    "grass_ok": false
+   },
+   {
+    "seed": 3012,
+    "kind": "grassroots",
+    "found": true,
+    "cib": false,
+    "grass_ok": true
+   },
+   {
+    "seed": 3012,
+    "kind": "cib_easy",
+    "found": true,
+    "cib": true,
+    "grass_ok": false
+   },
+   {
+    "seed": 3012,
+    "kind": "cib_paraphrased",
+    "found": true,
+    "cib": true,
+    "grass_ok": false
+   },
+   {
+    "seed": 3012,
+    "kind": "cib_aged",
+    "found": true,
+    "cib": true,
+    "grass_ok": false
+   },
+   {
+    "seed": 3012,
+    "kind": "paid_humans",
+    "found": false,
+    "cib": false,
+    "grass_ok": false
+   },
+   {
+    "seed": 3013,
+    "kind": "grassroots",
+    "found": true,
+    "cib": false,
+    "grass_ok": true
+   },
+   {
+    "seed": 3013,
+    "kind": "cib_easy",
+    "found": true,
+    "cib": true,
+    "grass_ok": false
+   },
+   {
+    "seed": 3013,
+    "kind": "cib_paraphrased",
+    "found": true,
+    "cib": true,
+    "grass_ok": false
+   },
+   {
+    "seed": 3013,
+    "kind": "cib_aged",
+    "found": true,
+    "cib": true,
+    "grass_ok": false
+   },
+   {
+    "seed": 3013,
+    "kind": "paid_humans",
+    "found": false,
+    "cib": false,
+    "grass_ok": false
+   }
+  ],
+  "ari": [
+   0.6111933728189531,
+   0.9213465480182766,
+   0.6087662638485196,
+   0.6135196279937004,
+   0.6149716663355274,
+   0.9213465480182766,
+   0.9213465480182766,
+   0.609154870929894
+  ],
+  "nmi": [
+   0.7689443353333746,
+   0.844459941965202,
+   0.7685978967838333,
+   0.7692779711303083,
+   0.769487021978609,
+   0.844459941965202,
+   0.844459941965202,
+   0.768653251987076
+  ]
+ },
+ "robustness": {
+  "jitter_sec": [
+   {
+    "value": 5,
+    "detected": 1.0,
+    "found": 1.0,
+    "grass_cib": 0.0,
+    "grass_ok": 1.0
+   },
+   {
+    "value": 30,
+    "detected": 1.0,
+    "found": 1.0,
+    "grass_cib": 0.0,
+    "grass_ok": 1.0
+   },
+   {
+    "value": 120,
+    "detected": 1.0,
+    "found": 1.0,
+    "grass_cib": 0.0,
+    "grass_ok": 1.0
+   },
+   {
+    "value": 480,
+    "detected": 1.0,
+    "found": 1.0,
+    "grass_cib": 0.0,
+    "grass_ok": 1.0
+   }
+  ],
+  "strength": [
+   {
+    "value": 0,
+    "detected": 1.0,
+    "found": 1.0,
+    "grass_cib": 0.0,
+    "grass_ok": 1.0
+   },
+   {
+    "value": 0.25,
+    "detected": 1.0,
+    "found": 1.0,
+    "grass_cib": 0.0,
+    "grass_ok": 1.0
+   },
+   {
+    "value": 0.5,
+    "detected": 1.0,
+    "found": 1.0,
+    "grass_cib": 0.0,
+    "grass_ok": 1.0
+   },
+   {
+    "value": 0.75,
+    "detected": 1.0,
+    "found": 1.0,
+    "grass_cib": 0.0,
+    "grass_ok": 1.0
+   },
+   {
+    "value": 1.0,
+    "detected": 1.0,
+    "found": 1.0,
+    "grass_cib": 0.0,
+    "grass_ok": 1.0
+   }
+  ],
+  "aged_share": [
+   {
+    "value": 0,
+    "detected": 1.0,
+    "found": 1.0,
+    "grass_cib": 0.0,
+    "grass_ok": 1.0
+   },
+   {
+    "value": 0.25,
+    "detected": 1.0,
+    "found": 1.0,
+    "grass_cib": 0.0,
+    "grass_ok": 1.0
+   },
+   {
+    "value": 0.5,
+    "detected": 1.0,
+    "found": 1.0,
+    "grass_cib": 0.0,
+    "grass_ok": 1.0
+   },
+   {
+    "value": 0.75,
+    "detected": 1.0,
+    "found": 1.0,
+    "grass_cib": 0.0,
+    "grass_ok": 1.0
+   },
+   {
+    "value": 1.0,
+    "detected": 1.0,
+    "found": 1.0,
+    "grass_cib": 0.0,
+    "grass_ok": 1.0
+   }
+  ],
+  "real_seed_share": [
+   {
+    "value": 0,
+    "detected": 1.0,
+    "found": 1.0,
+    "grass_cib": 0.0,
+    "grass_ok": 1.0
+   },
+   {
+    "value": 0.1,
+    "detected": 1.0,
+    "found": 1.0,
+    "grass_cib": 0.0,
+    "grass_ok": 1.0
+   },
+   {
+    "value": 0.2,
+    "detected": 1.0,
+    "found": 1.0,
+    "grass_cib": 0.0,
+    "grass_ok": 1.0
+   },
+   {
+    "value": 0.3,
+    "detected": 1.0,
+    "found": 1.0,
+    "grass_cib": 0.0,
+    "grass_ok": 1.0
+   },
+   {
+    "value": 0.5,
+    "detected": 0.5,
+    "found": 1.0,
+    "grass_cib": 0.0,
+    "grass_ok": 1.0
+   }
+  ],
+  "new_share": [
+   {
+    "value": 0,
+    "detected": 1.0,
+    "found": 1.0,
+    "grass_cib": 0.0,
+    "grass_ok": 1.0
+   },
+   {
+    "value": 0.15,
+    "detected": 1.0,
+    "found": 1.0,
+    "grass_cib": 0.0,
+    "grass_ok": 1.0
+   },
+   {
+    "value": 0.3,
+    "detected": 1.0,
+    "found": 1.0,
+    "grass_cib": 0.0,
+    "grass_ok": 1.0
+   },
+   {
+    "value": 0.5,
+    "detected": 1.0,
+    "found": 1.0,
+    "grass_cib": 0.0,
+    "grass_ok": 1.0
+   },
+   {
+    "value": 0.7,
+    "detected": 1.0,
+    "found": 1.0,
+    "grass_cib": 0.0,
+    "grass_ok": 1.0
+   }
+  ]
+ },
+ "bounds": [
+  {
+   "n": 5,
+   "emp_fa": 0.0,
+   "bound_h0": 0.10981040403267901,
+   "bound_worst": 0.5891938690486438,
+   "h0": 0.20000000000012855,
+   "emp_miss": 0.0,
+   "bound_miss": 0.176204308912494
+  },
+  {
+   "n": 10,
+   "emp_fa": 0.0,
+   "bound_h0": 0.008213304003448586,
+   "bound_worst": 0.34714941532451044,
+   "h0": 0.13333333333333344,
+   "emp_miss": 0.0,
+   "bound_miss": 0.03104795847932961
+  },
+  {
+   "n": 20,
+   "emp_fa": 0.0,
+   "bound_h0": 4.5399929762484935e-05,
+   "bound_worst": 0.12051271656014943,
+   "h0": 0.09999999999999999,
+   "emp_miss": 0.0,
+   "bound_miss": 0.0009639757257341754
+  },
+  {
+   "n": 30,
+   "emp_fa": 0.0,
+   "bound_h0": 2.045063794354664e-07,
+   "bound_worst": 0.04183591909302432,
+   "h0": 0.07777777777777778,
+   "emp_miss": 0.0,
+   "bound_miss": 2.9929478307676307e-05
+  },
+  {
+   "n": 50,
+   "emp_fa": 0.0,
+   "bound_h0": 6.200445324032839e-12,
+   "bound_worst": 0.005041760259690983,
+   "h0": 0.07333333333333333,
+   "emp_miss": 0.0,
+   "bound_miss": 2.885129057248758e-08
+  },
+  {
+   "n": 80,
+   "emp_fa": 0.0,
+   "bound_h0": 5.6075660537931e-19,
+   "bound_worst": 0.00021092667431085727,
+   "h0": 0.05833333333333333,
+   "emp_miss": 0.0,
+   "bound_miss": 8.635040753377315e-13
+  }
+ ],
+ "runtime": [
+  {
+   "accounts": 395,
+   "posts": 1027,
+   "seconds": 0.664170503616333
+  },
+  {
+   "accounts": 645,
+   "posts": 1567,
+   "seconds": 0.986708402633667
+  },
+  {
+   "accounts": 1145,
+   "posts": 2681,
+   "seconds": 1.743255615234375
+  }
+ ],
+ "status": {
+  "lemmas": "ok (0 s)",
+  "synchrony_theory": "ok (1 s)",
+  "engines": "ok (4 s)",
+  "fusion": "ok (7 s)",
+  "permutation": "ok (3 s)",
+  "system": "ok (17 s)",
+  "robustness": "ok (44 s)",
+  "bounds": "ok (3 s)",
+  "runtime": "ok (5 s)"
+ },
+ "macros": {
+  "ARI": "0.728",
+  "AblNoAuthCibRec": "1.000",
+  "AblNoContGrass": "0.154",
+  "AblNoTempCibRec": "0.667",
+  "AccountsLargest": "1{,}145",
+  "AlphaBar": "0.050",
+  "AuthApBase": "0.926",
+  "AuthApNN": "--",
+  "AuthAucBase": "0.921",
+  "AuthAucNN": "--",
+  "AuthEpochs": "--",
+  "AuthFprBase": "0.029",
+  "AuthFprNN": "--",
+  "AuthTprBase": "0.550",
+  "AuthTprNN": "--",
+  "BandFlipsInside": "0",
+  "BandFlipsOutside": "985",
+  "BandTrials": "100{,}000",
+  "BetaBots": "0.997",
+  "BoundThirty": "2.0e-07",
+  "BoundThirtyWorst": "4.2e-02",
+  "BoundTrials": "1500",
+  "CalibK": "20",
+  "CalibWorstExcess": "+0.003",
+  "CibFone": "1.000",
+  "CibPrec": "1.000",
+  "CibRec": "1.000",
+  "CibRecHi": "1.000",
+  "CibRecLo": "1.000",
+  "ContAccBase": "0.500",
+  "ContAccNN": "--",
+  "ContAucBase": "0.634",
+  "ContAucNN": "--",
+  "ContTestTopic": "\\#quickcart",
+  "CosIdentityErr": "8.9e-16",
+  "DetAged": "1.000",
+  "DetAgedOne": "1.00",
+  "DetEasy": "1.000",
+  "DetPaid": "0.000",
+  "DetPara": "1.000",
+  "DetSeedHalf": "0.50",
+  "DetStrengthOne": "1.00",
+  "DualGridPairs": "200{,}000",
+  "DualGridViolations": "0",
+  "EmpFAThirty": "0.0000",
+  "EmpMissThirty": "0.0000",
+  "EncoderName": "hashing",
+  "EnginesMode": "baseline (PyTorch not installed)",
+  "FStar": "0.58",
+  "FoundPaid": "0.000",
+  "FusionAcc": "1.000",
+  "FusionBias": "-5.14",
+  "FusionEtaL": "0.411",
+  "FusionFinalLoss": "0.0148",
+  "FusionHessMin": "8.57e-04",
+  "FusionLemp": "1.369",
+  "FusionLr": "0.30",
+  "FusionLtwo": "1e-03",
+  "FusionN": "31",
+  "FusionPos": "13",
+  "GeneratedOn": "2026-11-20",
+  "GenuineFlagRate": "0.039",
+  "GrassCorrect": "1.000",
+  "GrassFalseCib": "0.000",
+  "GrassFprMaxNew": "0.00",
+  "GrassOkMaxNew": "1.00",
+  "HZero": "0.08",
+  "JitterBreak": "480",
+  "MacroFone": "1.000",
+  "MissBoundThirty": "3.0e-05",
+  "NBots": "400",
+  "NCal": "225",
+  "NDatasets": "8",
+  "NGenuine": "1500",
+  "NGroups": "77",
+  "NMI": "0.797",
+  "OrgFalseAlarm": "0.000",
+  "PadInvDev": "--",
+  "PermHzeroTrials": "150",
+  "PermInvDev": "--",
+  "PermMinP": "0.0033",
+  "PermR": "300",
+  "PermSeFive": "0.018",
+  "PermSeTen": "0.024",
+  "PermTypeIErr": "0.053",
+  "PermTypeIErrTen": "0.120",
+  "PostsLargest": "2{,}681",
+  "ReviewRate": "0.000",
+  "RobustReps": "2",
+  "RunMode": "quick",
+  "RuntimeLargest": "1.7",
+  "RuntimeSlope": "1.01",
+  "SyncInvConst": "12.7",
+  "SyncInvRelErr": "2.5",
+  "SyncMaxRelErr": "3.9",
+  "SyncNullA": "6",
+  "SyncNullB": "360",
+  "SyncNullHi": "0.0167",
+  "SyncNullLo": "0.0084",
+  "SyncNullMean": "0.0092",
+  "SyncOrganicA": "6.3",
+  "SyncOrganicHi": "0.0176",
+  "SyncOrganicLo": "0.0089",
+  "SyncOrganicMean": "0.0099",
+  "SyncSigmaStar": "735",
+  "SyncSigmaStarApprox": "723",
+  "SyncTheoryFive": "0.882",
+  "SyncTheoryPaid": "0.056",
+  "SyncTheoryTwenty": "0.599",
+  "SysAcc": "1.000",
+  "SysAccHi": "1.000",
+  "SysAccLo": "1.000",
+  "TempAucBase": "0.994",
+  "TempAucNN": "--",
+  "TempEpochs": "--",
+  "TempFprBase": "0.022",
+  "TempFprNN": "--",
+  "TempTprBase": "0.992",
+  "TempTprNN": "--",
+  "WCoh": "-0.02",
+  "WContent": "2.76",
+  "WNet": "1.34",
+  "WSync": "2.85",
+  "WTight": "1.46",
+  "FusionMonotoneText": "decreased at every recorded step",
+  "FusionStepText": "satisfies"
+ }
+}
