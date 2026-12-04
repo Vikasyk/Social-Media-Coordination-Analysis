@@ -1,0 +1,185 @@
+seed,topic,group,truth,n_accounts,full,no_temporal,no_content,no_authenticity,no_network,no_homogeneity
+1000,#novaphone,C01,grassroots,120,Grassroots movement,Grassroots movement,Organic activity,Grassroots movement,Grassroots movement,Grassroots movement
+1000,#novaphone,C02,cib,40,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate
+1000,#novaphone,C03,cib,30,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate
+1000,#novaphone,C04,cib,30,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate
+1000,#novaphone,R01,random_organic,69,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity
+1000,#novaphone,R02,random_organic,54,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity
+1000,#novaphone,R03,random_organic,19,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity
+1000,#novaphone,R04,random_organic,11,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity
+1000,#novaphone,R05,random_organic,28,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity
+1001,#metroline3,C01,grassroots,120,Grassroots movement,Grassroots movement,Organic activity,Grassroots movement,Grassroots movement,Grassroots movement
+1001,#metroline3,C02,cib,40,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate
+1001,#metroline3,C03,cib,30,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate
+1001,#metroline3,C04,cib,30,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate
+1001,#metroline3,R01,random_organic,79,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity
+1001,#metroline3,R02,random_organic,77,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity
+1001,#metroline3,R03,random_organic,12,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity
+1001,#metroline3,R04,random_organic,54,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity
+1001,#metroline3,R05,random_organic,20,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity
+1002,#lakefest,C01,grassroots,120,Grassroots movement,Grassroots movement,Organic activity,Grassroots movement,Grassroots movement,Grassroots movement
+1002,#lakefest,C02,cib,40,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate
+1002,#lakefest,C03,cib,30,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate
+1002,#lakefest,C04,cib,30,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate
+1002,#lakefest,R01,random_organic,23,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity
+1002,#lakefest,R02,random_organic,71,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity
+1002,#lakefest,R03,random_organic,24,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity
+1002,#lakefest,R04,random_organic,24,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity
+1002,#lakefest,R05,random_organic,78,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity
+1003,#quickcart,C01,grassroots,120,Grassroots movement,Grassroots movement,Organic activity,Grassroots movement,Grassroots movement,Grassroots movement
+1003,#quickcart,C02,cib,40,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate
+1003,#quickcart,C03,cib,30,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate
+1003,#quickcart,C04,cib,30,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate
+1003,#quickcart,C05,paid,7,Grassroots movement,Organic activity,Organic activity,Grassroots movement,Grassroots movement,Grassroots movement
+1003,#quickcart,R01,random_organic,67,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity
+1003,#quickcart,R02,random_organic,60,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity
+1003,#quickcart,R03,random_organic,58,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity
+1003,#quickcart,R04,random_organic,20,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity
+1003,#quickcart,R05,random_organic,33,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity
+1010,#novaphone,C01,grassroots,120,Grassroots movement,Grassroots movement,Organic activity,Grassroots movement,Grassroots movement,Grassroots movement
+1010,#novaphone,C02,cib,40,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate
+1010,#novaphone,C03,cib,30,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate
+1010,#novaphone,C04,cib,30,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate
+1010,#novaphone,C05,paid,6,Needs human review,Organic activity,Organic activity,Needs human review,Organic activity,Needs human review
+1010,#novaphone,R01,random_organic,79,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity
+1010,#novaphone,R02,random_organic,28,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity
+1010,#novaphone,R03,random_organic,12,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity
+1010,#novaphone,R04,random_organic,61,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity
+1010,#novaphone,R05,random_organic,29,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity
+1011,#metroline3,C01,grassroots,120,Grassroots movement,Grassroots movement,Organic activity,Grassroots movement,Grassroots movement,Grassroots movement
+1011,#metroline3,C02,cib,40,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate
+1011,#metroline3,C03,cib,30,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate
+1011,#metroline3,C04,cib,30,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate
+1011,#metroline3,R01,random_organic,74,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity
+1011,#metroline3,R02,random_organic,14,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity
+1011,#metroline3,R03,random_organic,22,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity
+1011,#metroline3,R04,random_organic,42,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity
+1011,#metroline3,R05,random_organic,52,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity
+1012,#lakefest,C01,grassroots,120,Grassroots movement,Grassroots movement,Organic activity,Grassroots movement,Grassroots movement,Grassroots movement
+1012,#lakefest,C02,cib,40,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate
+1012,#lakefest,C03,cib,30,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate
+1012,#lakefest,C04,cib,30,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate
+1012,#lakefest,R01,random_organic,42,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity
+1012,#lakefest,R02,random_organic,16,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity
+1012,#lakefest,R03,random_organic,34,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity
+1012,#lakefest,R04,random_organic,19,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity
+1012,#lakefest,R05,random_organic,23,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity
+1013,#quickcart,C01,grassroots,120,Grassroots movement,Grassroots movement,Organic activity,Grassroots movement,Grassroots movement,Grassroots movement
+1013,#quickcart,C02,cib,40,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate
+1013,#quickcart,C03,cib,30,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate
+1013,#quickcart,C04,cib,30,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate
+1013,#quickcart,R01,random_organic,34,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity
+1013,#quickcart,R02,random_organic,55,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity
+1013,#quickcart,R03,random_organic,17,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity
+1013,#quickcart,R04,random_organic,68,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity
+1013,#quickcart,R05,random_organic,52,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity
+1020,#novaphone,C01,grassroots,120,Grassroots movement,Grassroots movement,Organic activity,Grassroots movement,Grassroots movement,Grassroots movement
+1020,#novaphone,C02,cib,40,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate
+1020,#novaphone,C03,cib,30,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate
+1020,#novaphone,C04,cib,30,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate
+1020,#novaphone,R01,random_organic,41,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity
+1020,#novaphone,R02,random_organic,15,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity
+1020,#novaphone,R03,random_organic,55,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity
+1020,#novaphone,R04,random_organic,58,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity
+1020,#novaphone,R05,random_organic,30,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity
+1021,#metroline3,C01,grassroots,120,Grassroots movement,Grassroots movement,Organic activity,Grassroots movement,Grassroots movement,Grassroots movement
+1021,#metroline3,C02,cib,40,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate
+1021,#metroline3,C03,cib,30,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate
+1021,#metroline3,C04,cib,30,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate
+1021,#metroline3,R01,random_organic,47,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity
+1021,#metroline3,R02,random_organic,39,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity
+1021,#metroline3,R03,random_organic,36,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity
+1021,#metroline3,R04,random_organic,56,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity
+1021,#metroline3,R05,random_organic,16,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity
+1022,#lakefest,C01,grassroots,120,Grassroots movement,Grassroots movement,Organic activity,Grassroots movement,Grassroots movement,Grassroots movement
+1022,#lakefest,C02,cib,40,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate
+1022,#lakefest,C03,cib,30,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate
+1022,#lakefest,C04,cib,30,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate
+1022,#lakefest,R01,random_organic,22,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity
+1022,#lakefest,R02,random_organic,22,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity
+1022,#lakefest,R03,random_organic,60,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity
+1022,#lakefest,R04,random_organic,34,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity
+1022,#lakefest,R05,random_organic,26,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity
+1023,#quickcart,C01,grassroots,120,Grassroots movement,Grassroots movement,Organic activity,Grassroots movement,Grassroots movement,Grassroots movement
+1023,#quickcart,C02,cib,40,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate
+1023,#quickcart,C03,cib,30,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate
+1023,#quickcart,C04,cib,30,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate
+1023,#quickcart,R01,random_organic,70,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity
+1023,#quickcart,R02,random_organic,20,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity
+1023,#quickcart,R03,random_organic,11,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity
+1023,#quickcart,R04,random_organic,51,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity
+1023,#quickcart,R05,random_organic,55,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity
+1030,#novaphone,C01,grassroots,120,Grassroots movement,Grassroots movement,Organic activity,Grassroots movement,Grassroots movement,Grassroots movement
+1030,#novaphone,C02,cib,40,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate
+1030,#novaphone,C03,cib,30,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate
+1030,#novaphone,C04,cib,30,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate
+1030,#novaphone,R01,random_organic,47,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity
+1030,#novaphone,R02,random_organic,20,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity
+1030,#novaphone,R03,random_organic,18,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity
+1030,#novaphone,R04,random_organic,19,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity
+1030,#novaphone,R05,random_organic,51,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity
+1031,#metroline3,C01,grassroots,120,Grassroots movement,Grassroots movement,Organic activity,Grassroots movement,Grassroots movement,Grassroots movement
+1031,#metroline3,C02,cib,40,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate
+1031,#metroline3,C03,cib,30,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate
+1031,#metroline3,C04,cib,30,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate
+1031,#metroline3,R01,random_organic,57,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity
+1031,#metroline3,R02,random_organic,28,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity
+1031,#metroline3,R03,random_organic,38,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity
+1031,#metroline3,R04,random_organic,18,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity
+1031,#metroline3,R05,random_organic,71,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity
+1032,#lakefest,C01,grassroots,120,Grassroots movement,Grassroots movement,Organic activity,Grassroots movement,Grassroots movement,Grassroots movement
+1032,#lakefest,C02,cib,40,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate
+1032,#lakefest,C03,cib,30,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate
+1032,#lakefest,C04,cib,30,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate
+1032,#lakefest,R01,random_organic,14,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity
+1032,#lakefest,R02,random_organic,33,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity
+1032,#lakefest,R03,random_organic,70,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity
+1032,#lakefest,R04,random_organic,56,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity
+1032,#lakefest,R05,random_organic,15,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity
+1033,#quickcart,C01,grassroots,120,Grassroots movement,Grassroots movement,Organic activity,Grassroots movement,Grassroots movement,Grassroots movement
+1033,#quickcart,C02,cib,40,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate
+1033,#quickcart,C03,cib,30,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate
+1033,#quickcart,C04,cib,30,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate
+1033,#quickcart,R01,random_organic,56,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity
+1033,#quickcart,R02,random_organic,29,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity
+1033,#quickcart,R03,random_organic,65,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity
+1033,#quickcart,R04,random_organic,78,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity
+1033,#quickcart,R05,random_organic,34,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity
+1040,#novaphone,C01,grassroots,69,Grassroots movement,Grassroots movement,Needs human review,Grassroots movement,Grassroots movement,Grassroots movement
+1040,#novaphone,C02,grassroots,51,Grassroots movement,Grassroots movement,Needs human review,Grassroots movement,Grassroots movement,Grassroots movement
+1040,#novaphone,C03,cib,40,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate
+1040,#novaphone,C04,cib,30,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate
+1040,#novaphone,C05,cib,30,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate
+1040,#novaphone,R01,random_organic,70,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity
+1040,#novaphone,R02,random_organic,53,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity
+1040,#novaphone,R03,random_organic,74,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity
+1040,#novaphone,R04,random_organic,39,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity
+1040,#novaphone,R05,random_organic,47,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity
+1041,#metroline3,C01,grassroots,64,Grassroots movement,Grassroots movement,Organic activity,Grassroots movement,Grassroots movement,Grassroots movement
+1041,#metroline3,C02,grassroots,56,Grassroots movement,Grassroots movement,Organic activity,Grassroots movement,Grassroots movement,Grassroots movement
+1041,#metroline3,C03,cib,40,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate
+1041,#metroline3,C04,cib,30,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate
+1041,#metroline3,C05,cib,30,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate
+1041,#metroline3,R01,random_organic,72,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity
+1041,#metroline3,R02,random_organic,41,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity
+1041,#metroline3,R03,random_organic,34,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity
+1041,#metroline3,R04,random_organic,68,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity
+1041,#metroline3,R05,random_organic,51,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity
+1042,#lakefest,C01,grassroots,120,Grassroots movement,Grassroots movement,Organic activity,Grassroots movement,Grassroots movement,Grassroots movement
+1042,#lakefest,C02,cib,40,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate
+1042,#lakefest,C03,cib,30,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate
+1042,#lakefest,C04,cib,30,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate
+1042,#lakefest,R01,random_organic,10,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity
+1042,#lakefest,R02,random_organic,50,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity
+1042,#lakefest,R03,random_organic,14,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity
+1042,#lakefest,R04,random_organic,12,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity
+1042,#lakefest,R05,random_organic,30,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity
+1043,#quickcart,C01,grassroots,120,Grassroots movement,Grassroots movement,Organic activity,Grassroots movement,Grassroots movement,Grassroots movement
+1043,#quickcart,C02,cib,40,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate
+1043,#quickcart,C03,cib,30,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate
+1043,#quickcart,C04,cib,30,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate,CIB - escalate
+1043,#quickcart,R01,random_organic,55,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity
+1043,#quickcart,R02,random_organic,50,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity
+1043,#quickcart,R03,random_organic,27,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity
+1043,#quickcart,R04,random_organic,56,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity
+1043,#quickcart,R05,random_organic,56,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity,Organic activity
